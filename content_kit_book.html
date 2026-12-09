@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Days Facebook Sales Content Kit - সম্পূর্ণ প্রোডাক্ট বুক</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body, h1, h2, h3, h4, p, td, th, li, div, span, a, button {
+            font-family: 'Noto Sans Bengali', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif !important;
+        }
+        
+        .emoji {
+            font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif !important;
+            font-style: normal;
+            font-weight: 400 !important;
+        }
+
+        body {
+            background-color: #e2e8f0;
+            color: #1e293b;
+            line-height: 1.75;
+            margin: 0;
+            padding: 0;
+        }
+
+        .page-container {
+            max-width: 900px;
+            margin: 24px auto;
+            background: #ffffff;
+            padding: 45px 55px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+            border: 3px double #cbd5e1;
+            border-radius: 12px;
+        }
+
+        /* 3D Book Styling */
+        .book-3d-wrapper {
+            perspective: 1000px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 22px auto;
+        }
+        .book-3d {
+            width: 215px;
+            height: 285px;
+            position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-24deg) rotateX(6deg);
+            transition: transform 0.4s ease;
+            box-shadow: 18px 22px 32px rgba(15, 23, 42, 0.35);
+            border-radius: 4px 12px 12px 4px;
+            background: linear-gradient(145deg, #0f172a 0%, #1e293b 65%, #334155 100%);
+            border: 2px solid #f59e0b;
+            color: #ffffff;
+            padding: 18px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+        .book-3d:hover {
+            transform: rotateY(-12deg) rotateX(2deg);
+        }
+        .book-3d::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -18px;
+            width: 18px;
+            height: 100%;
+            background: linear-gradient(90deg, #b45309, #f59e0b);
+            transform-origin: right;
+            transform: rotateY(-90deg);
+            border-radius: 4px 0 0 4px;
+        }
+        .book-3d::after {
+            content: '';
+            position: absolute;
+            top: 4px;
+            right: -10px;
+            width: 10px;
+            height: calc(100% - 8px);
+            background: repeating-linear-gradient(90deg, #f8fafc 0px, #f8fafc 2px, #cbd5e1 2px, #cbd5e1 4px);
+            transform-origin: left;
+            transform: rotateY(90deg);
+        }
+
+        .module-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            padding: 16px 22px;
+            border-radius: 10px;
+            margin-top: 34px;
+            margin-bottom: 18px;
+            border-left: 6px solid #f59e0b;
+            scroll-margin-top: 80px;
+        }
+
+        .category-title {
+            background-color: #fffbeb;
+            border-left: 4px solid #d97706;
+            color: #92400e;
+            padding: 8px 14px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-radius: 0 6px 6px 0;
+            scroll-margin-top: 80px;
+        }
+
+        .item-card {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .reply-box {
+            background-color: #f0fdf4;
+            border: 1px solid #86efac;
+            border-left: 5px solid #16a34a;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        /* Visible both on Screen AND inside exported PDF */
+        .pdf-copy-link {
+            display: inline-block;
+            float: right;
+            margin-left: 10px;
+            margin-bottom: 4px;
+            background-color: #fef3c7;
+            color: #92400e !important;
+            border: 1.5px solid #f59e0b;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 2px 10px;
+            border-radius: 6px;
+            text-decoration: none !important;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .pdf-copy-link:hover {
+            background-color: #f59e0b;
+            color: #0f172a !important;
+        }
+
+        table.calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table.calendar-table th, table.calendar-table td {
+            border: 1px solid #94a3b8;
+            padding: 8px 10px;
+            text-align: left;
+            font-size: 0.92rem;
+        }
+        table.calendar-table th {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+        table.calendar-table tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        .placeholder-tag {
+            background-color: #fef3c7;
+            color: #b45309;
+            padding: 1px 5px;
+            border-radius: 4px;
+            font-weight: 700;
+            border: 1px solid #fde68a;
+        }
+
+        .toc-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 14px;
+            border-bottom: 1px dashed #cbd5e1;
+            color: #0f172a;
+            text-decoration: none;
+            transition: all 0.2s;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        .toc-link:hover {
+            background-color: #fffbeb;
+            color: #b45309;
+            padding-left: 18px;
+        }
+
+        .sub-toc-link {
+            display: inline-block;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            font-size: 0.82rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            border: 1px solid #cbd5e1;
+            transition: all 0.2s;
+            font-weight: 500;
+        }
+        .sub-toc-link:hover {
+            background-color: #fef3c7;
+            border-color: #f59e0b;
+            color: #92400e;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 15mm 14mm 15mm 14mm;
+        }
+
+        @media print {
+            html, body {
+                background: #ffffff !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .pdf-copy-link {
+                display: inline-block !important;
+                background-color: #fef3c7 !important;
+                color: #92400e !important;
+                border: 1px solid #f59e0b !important;
+            }
+            .print-page-frame {
+                display: block !important;
+                position: fixed;
+                top: -7mm;
+                left: -6mm;
+                right: -6mm;
+                bottom: -7mm;
+                border: 2px solid #0f172a;
+                outline: 1.5px solid #f59e0b;
+                outline-offset: -4px;
+                pointer-events: none;
+                z-index: 9999;
+                box-sizing: border-box;
+            }
+            .page-container {
+                box-shadow: none !important;
+                border: none !important;
+                border-radius: 0 !important;
+                margin: 0 !important;
+                padding: 2mm 2mm !important;
+                max-width: 100% !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+            }
+            .cover-page {
+                page-break-after: always;
+                min-height: 262mm;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                border: none !important;
+                padding: 4px 10px !important;
+            }
+            .toc-page {
+                page-break-after: always;
+                padding-top: 2px !important;
+                padding-bottom: 2px !important;
+            }
+            .module-header {
+                margin-top: 16px !important;
+                margin-bottom: 10px !important;
+                padding: 11px 16px !important;
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            .category-title {
+                margin-top: 12px !important;
+                margin-bottom: 8px !important;
+                padding: 6px 12px !important;
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            .item-card, .reply-box {
+                margin-bottom: 7px !important;
+                padding: 9px 12px !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            tr {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .ending-page {
+                page-break-before: always;
+                page-break-after: avoid;
+                min-height: 260mm;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                margin-top: 0 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Print Border Frame -->
+    <div class="print-page-frame hidden"></div>
+
+    <!-- Instant Auto-Copy Modal (Opens automatically when user clicks "কপি করুন" inside the PDF) -->
+    <div id="pdf-copy-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 border-2 border-amber-500 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b pb-3">
+                <span id="copy-modal-status" class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full">✅ সম্পূর্ণ কপি হয়ে গেছে!</span>
+                <button type="button" onclick="closeCopyModal()" class="text-slate-400 hover:text-slate-700 font-bold text-xl cursor-pointer">✕</button>
+            </div>
+            <p class="text-xs text-slate-500 font-semibold">নিচের লেখাটি কোনো অক্ষর না ভেঙে কপি হয়েছে—এখন সরাসরি Facebook-এ Paste করুন:</p>
+            <textarea id="copy-modal-textarea" rows="5" readonly class="w-full p-3 rounded-xl border border-slate-300 bg-slate-50 text-sm text-slate-900 focus:outline-none"></textarea>
+            <div class="flex gap-3">
+                <button type="button" onclick="copyFromModalTextarea()" class="flex-1 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-2.5 rounded-xl text-sm cursor-pointer">📋 আবার কপি করুন</button>
+                <button type="button" onclick="closeCopyModal()" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white font-bold text-sm cursor-pointer">বন্ধ করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Bar -->
+    <div class="no-print sticky top-0 z-40 bg-slate-900 text-white py-3 px-4 shadow-lg border-b border-slate-700">
+        <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div>
+                <h2 class="font-bold text-base md:text-lg text-amber-400">30 Days Facebook Sales Content Kit</h2>
+                <p class="text-xs text-slate-300">প্রতিটি ক্যাপশনের পাশে <strong>"📋 কপি"</strong> বাটন যুক্ত রয়েছে (HTML ও PDF উভয় ভার্সনেই কাজ করবে)</p>
+            </div>
+            <div class="flex gap-3">
+                <button onclick="downloadWord()" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-4 py-2 rounded-lg text-sm flex items-center gap-2 shadow cursor-pointer transition">
+                    <span class="emoji">📄</span> Word ফাইল (.doc)
+                </button>
+                <button onclick="window.print()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-4 py-2 rounded-lg text-sm flex items-center gap-2 shadow cursor-pointer transition">
+                    <span class="emoji">📕</span> PDF সেভ / প্রিন্ট
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Document Content -->
+    <div id="documentContent" class="page-container">
+
+        <!-- COVER PAGE -->
+        <div class="cover-page text-center py-6 px-6 border-2 border-slate-300 rounded-2xl bg-gradient-to-b from-slate-50 via-white to-amber-50/40">
+            <div class="inline-block bg-amber-100 text-amber-900 font-bold px-4 py-1.5 rounded-full text-sm mb-3 border border-amber-300">
+                ফেইসবুক ও এফ-কমার্স ব্যবসায়ীদের জন্য কমপ্লিট সলিউশন
+            </div>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-3 leading-tight">
+                30 Days Facebook Sales<br><span class="text-orange-600">Content Kit</span>
+            </h1>
+            <p class="text-base md:text-lg text-slate-600 max-w-xl mx-auto mb-4">
+                প্রতিদিন কী পোস্ট করবেন তার দুশ্চিন্তা শেষ! প্রতিটি ক্যাপশনের পাশের <strong>"📋 কপি"</strong> বাটনে ক্লিক করুন, নিজের প্রোডাক্টের নাম বসান, আর সেল বাড়ান।
+            </p>
+
+            <!-- 3D Book Mockup -->
+            <div class="book-3d-wrapper">
+                <div class="book-3d">
+                    <div>
+                        <span style="background:#f59e0b; color:#0f172a; font-size:10px; font-weight:800; padding:2px 8px; border-radius:20px; display:inline-block;">COMPLETE EDITION</span>
+                        <h3 style="font-size:18px; font-weight:800; line-height:1.3; margin-top:10px; color:#ffffff;">30 DAYS FACEBOOK SALES</h3>
+                        <p style="font-size:13px; font-weight:700; color:#fbbf24; margin-top:2px;">CONTENT KIT</p>
+                    </div>
+                    <div style="border-top:1px solid rgba(255,255,255,0.2); border-bottom:1px solid rgba(255,255,255,0.2); padding:8px 0; font-size:11px; color:#e2e8f0; line-height:1.5;">
+                        ১০০টি বাংলা ক্যাপশন<br>
+                        ৩০টি অ্যাড কপি • ৫০টি অফার<br>
+                        ২০টি Canva গাইড • ১৫টি রিলস
+                    </div>
+                    <div style="font-size:10px; color:#94a3b8;">
+                        F-Commerce Growth System
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl p-5 max-w-lg mx-auto text-left shadow-sm">
+                <h3 class="font-bold text-slate-900 mb-2.5 border-b pb-1.5 text-center text-base">এই প্রোডাক্ট বুকে যা যা থাকছে:</h3>
+                <ul class="space-y-1.5 text-slate-700 font-medium text-sm">
+                    <li><span class="emoji">✅</span> <strong>মডিউল ০:</strong> Quick Start Guide (প্রথম ৭ দিনের রোডম্যাপ)</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ১:</strong> ৩০ দিনের পোস্টিং ক্যালেন্ডার</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ২:</strong> ১০০টি রেডি বাংলা ক্যাপশন (১০ ক্যাটাগরি)</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৩:</strong> ৩০টি হাই-কনভার্টিং Facebook অ্যাড কপি</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৪:</strong> ৫০টি সেলস অফার আইডিয়া (রেগুলার + ফেস্টিভ্যাল)</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৫:</strong> ২০টি Canva টেমপ্লেট লেআউট ও ডিজাইন গাইড</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৬:</strong> ১৫টি রিলস ও শর্ট ভিডিও স্ক্রিপ্ট</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৭:</strong> ১০টি ইনবক্স রিপ্লাই স্ক্রিপ্ট</li>
+                    <li><span class="emoji">✅</span> <strong>মডিউল ৮ (বোনাস):</strong> ২৫টি ChatGPT প্রম্পট (বাংলা ব্যবসার জন্য)</li>
+                </ul>
+            </div>
+
+            <p class="text-xs text-slate-500 mt-4">© 30 Days Facebook Sales Content Kit • কপি ও রিসেল করা সম্পূর্ণ নিষিদ্ধ</p>
+        </div>
+
+        <!-- TABLE OF CONTENTS (সূচীপত্র) -->
+        <div id="toc" class="toc-page py-6">
+            <div class="text-center mb-5">
+                <span class="bg-slate-900 text-amber-400 text-xs font-bold px-3 py-1 rounded-full">NAVIGATION INDEX</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-2"><span class="emoji">📑</span> সূচীপত্র (Table of Contents)</h2>
+                <p class="text-sm text-slate-600 mt-1">যেকোনো মডিউল বা ক্যাটাগরির নামের ওপর ক্লিক করলে সরাসরি সেই অংশে চলে যাবেন</p>
+            </div>
+
+            <div class="bg-white border-2 border-slate-200 rounded-2xl p-4 shadow-sm space-y-1">
+                <a href="#module-0" class="toc-link">
+                    <span><span class="emoji">🚀</span> মডিউল ০: Quick Start Guide (প্রথম ৭ দিনের রোডম্যাপ)</span>
+                    <span class="text-xs bg-amber-100 text-amber-800 px-2.5 py-1 rounded font-bold">শুরু করুন →</span>
+                </a>
+                <a href="#module-1" class="toc-link">
+                    <span><span class="emoji">📅</span> মডিউল ১: ৩০ দিনের পোস্টিং ক্যালেন্ডার</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">দিন ১ - ৩০ →</span>
+                </a>
+                
+                <div class="py-2 border-b border-dashed border-slate-300">
+                    <a href="#module-2" class="toc-link border-none pb-1">
+                        <span><span class="emoji">✍️</span> মডিউল ২: ১০০টি রেডি বাংলা ক্যাপশন ব্যাংক</span>
+                        <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">ক্যাপশন ১ - ১০০ →</span>
+                    </a>
+                    <div class="flex flex-wrap gap-1.5 pl-6 pr-2 pt-1 pb-1">
+                        <a href="#cap-cat-1" class="sub-toc-link">১. নতুন প্রোডাক্ট লঞ্চ (১-১০)</a>
+                        <a href="#cap-cat-2" class="sub-toc-link">২. অফার ও ডিসকাউন্ট (১১-২০)</a>
+                        <a href="#cap-cat-3" class="sub-toc-link">৩. কাস্টমার রিভিউ (২১-৩০)</a>
+                        <a href="#cap-cat-4" class="sub-toc-link">৪. ব্যবহারের টিপস (৩১-৪০)</a>
+                        <a href="#cap-cat-5" class="sub-toc-link">৫. বিহাইন্ড দ্য সিনস (৪১-৫০)</a>
+                        <a href="#cap-cat-6" class="sub-toc-link">৬. লিমিটেড স্টক (৫১-৬০)</a>
+                        <a href="#cap-cat-7" class="sub-toc-link">৭. প্রশ্ন ও এনগেজমেন্ট (৬১-৭০)</a>
+                        <a href="#cap-cat-8" class="sub-toc-link">৮. ফেস্টিভ্যাল অফার (৭১-৮০)</a>
+                        <a href="#cap-cat-9" class="sub-toc-link">৯. ডেলিভারি ও বিশ্বাস (৮১-৯০)</a>
+                        <a href="#cap-cat-10" class="sub-toc-link">১০. রিস্টক ও বেস্টসেলার (৯১-১০০)</a>
+                    </div>
+                </div>
+
+                <div class="py-2 border-b border-dashed border-slate-300">
+                    <a href="#module-3" class="toc-link border-none pb-1">
+                        <span><span class="emoji">📢</span> মডিউল ৩: ৩০টি Facebook অ্যাড কপি টেমপ্লেট</span>
+                        <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">অ্যাড ১ - ৩০ →</span>
+                    </a>
+                    <div class="flex flex-wrap gap-1.5 pl-6 pr-2 pt-1 pb-1">
+                        <a href="#ad-ang-1" class="sub-toc-link">অ্যাঙ্গেল ১: সমস্যা → সমাধান</a>
+                        <a href="#ad-ang-2" class="sub-toc-link">অ্যাঙ্গেল ২: অফার ও আর্জেন্সি</a>
+                        <a href="#ad-ang-3" class="sub-toc-link">অ্যাঙ্গেল ৩: সোশ্যাল প্রুফ</a>
+                        <a href="#ad-ang-4" class="sub-toc-link">অ্যাঙ্গেল ৪: ফিচার ও তুলনা</a>
+                        <a href="#ad-ang-5" class="sub-toc-link">অ্যাঙ্গেল ৫: রিটার্গেটিং</a>
+                    </div>
+                </div>
+
+                <a href="#module-4" class="toc-link">
+                    <span><span class="emoji">🎁</span> মডিউল ৪: ৫০টি সেলস অফার আইডিয়া ব্যাংক</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">অফার ১ - ৫০ →</span>
+                </a>
+                <a href="#module-5" class="toc-link">
+                    <span><span class="emoji">🎨</span> মডিউল ৫: ২০টি Canva এডিটেবল টেমপ্লেট লেআউট গাইড</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">টেমপ্লেট ১ - ২০ →</span>
+                </a>
+                <a href="#module-6" class="toc-link">
+                    <span><span class="emoji">🎬</span> মডিউল ৬: ১৫টি রিলস ও শর্ট ভিডিও স্ক্রিপ্ট</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">স্ক্রিপ্ট ১ - ১৫ →</span>
+                </a>
+                <a href="#module-7" class="toc-link">
+                    <span><span class="emoji">💬</span> মডিউল ৭: ১০টি কনভার্শন-ফোকাসড ইনবক্স রিপ্লাই স্ক্রিপ্ট</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">রিপ্লাই ১ - ১০ →</span>
+                </a>
+                <a href="#module-8" class="toc-link">
+                    <span><span class="emoji">🤖</span> মডিউল ৮ (বোনাস): ২৫টি ChatGPT প্রম্পট</span>
+                    <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded font-bold">প্রম্পট ১ - ২৫ →</span>
+                </a>
+                <a href="#ending-note" class="toc-link border-none">
+                    <span><span class="emoji">💛</span> বিশেষ বার্তা, অনুপ্রেরণা ও কাস্টমার সাপোর্ট</span>
+                    <span class="text-xs bg-amber-100 text-amber-800 px-2.5 py-1 rounded font-bold">শেষ কথা →</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- MODULE 0: QUICK START GUIDE -->
+        <div id="module-0" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ০: Quick Start Guide ("প্রথম ৭ দিনে কীভাবে ব্যবহার করবেন")</h2>
+                <p class="text-slate-300 text-sm mt-1">কিটটি সর্বোচ্চ কার্যকরভাবে ব্যবহার করার ধাপে ধাপে নির্দেশিকা</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <div class="space-y-3">
+            <div class="item-card">
+                <h3 class="font-bold text-slate-900 text-lg">ধাপ ১ (দিন ১): প্রস্তুতি ও প্রোডাক্ট লিস্ট তৈরি (৩০ মিনিট)</h3>
+                <p class="text-slate-700 mt-1">ফোনের নোটপ্যাডে আপনার সেরা ৩-৫টি প্রোডাক্টের নাম, রেগুলার দাম, অফার দাম, ডেলিভারি চার্জ এবং কালার/সাইজ লিখে রাখুন। ফ্রি Canva অ্যাপটি ইনস্টল করুন।</p>
+            </div>
+            <div class="item-card">
+                <h3 class="font-bold text-slate-900 text-lg">ধাপ ২ (দিন ২): ৩০ দিনের ক্যালেন্ডার থেকে ৭ দিনের ক্যাপশন বাছাই (২০ মিনিট)</h3>
+                <p class="text-slate-700 mt-1">মডিউল ১-এর ক্যালেন্ডার দেখে প্রথম ৭ দিনের পোস্ট টাইপ সিলেক্ট করুন। এরপর মডিউল ২ থেকে ৭টি ক্যাপশন কপি করে হলুদ রঙের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> ও <span class="placeholder-tag">[দাম]</span>-এর জায়গায় আপনার তথ্য বসান।</p>
+            </div>
+            <div class="item-card">
+                <h3 class="font-bold text-slate-900 text-lg">ধাপ ৩ (দিন ৩): Canva টেমপ্লেট এডিট (৩০ মিনিট)</h3>
+                <p class="text-slate-700 mt-1">মডিউল ৫-এর নির্দেশনা অনুযায়ী Canva টেমপ্লেট ওপেন করে আপনার প্রোডাক্টের পরিষ্কার ছবি ও দাম বসিয়ে PNG ফরম্যাটে সেভ করুন।</p>
+            </div>
+            <div class="item-card">
+                <h3 class="font-bold text-slate-900 text-lg">ধাপ ৪ (দিন ৪): পোস্ট শিডিউল ও ইনবক্স অটোমেশন (২০ মিনিট)</h3>
+                <p class="text-slate-700 mt-1">Meta Business Suite থেকে ৭ দিনের পোস্ট শিডিউল করে রাখুন। মডিউল ৭ থেকে "দাম কত?" এবং "অর্ডার কনফার্মেশন" রিপ্লাইগুলো ফোনের কিবোর্ড শর্টকাটে সেভ করুন।</p>
+            </div>
+            <div class="item-card">
+                <h3 class="font-bold text-slate-900 text-lg">ধাপ ৫ (দিন ৫-৭): রিলস তৈরি, অফার লঞ্চ ও ফলো-আপ</h3>
+                <p class="text-slate-700 mt-1">মডিউল ৬ দেখে মোবাইল দিয়ে ১৫ সেকেন্ডের ২টি রিলস বানান। মডিউল ৪ থেকে একটি অফার বেছে নিয়ে মডিউল ৩-এর অ্যাড কপি দিয়ে বুস্ট/অ্যাড চালু করুন।</p>
+            </div>
+        </div>
+
+        <!-- MODULE 1: 30 DAYS CALENDAR -->
+        <div id="module-1" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ১: ৩০ দিনের পোস্টিং ক্যালেন্ডার</h2>
+                <p class="text-slate-300 text-sm mt-1">প্রতিদিন কী পোস্ট করবেন তার সম্পূর্ণ ৩০ দিনের রোডম্যাপ</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <table class="calendar-table">
+            <thead>
+                <tr>
+                    <th style="width: 14%;">দিন</th>
+                    <th style="width: 36%;">পোস্টের ধরন / বিষয়</th>
+                    <th style="width: 25%;">ক্যাপশন ক্যাটাগরি</th>
+                    <th style="width: 25%;">ডিজাইন / ফরম্যাট</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>দিন ১</strong></td><td>নতুন কালেকশন বা বেস্টসেলার পরিচিতি</td><td>নতুন প্রোডাক্ট লঞ্চ</td><td>প্রোডাক্ট হাইলাইট কার্ড</td></tr>
+                <tr><td><strong>দিন ২</strong></td><td>কাস্টমারের সমস্যার সমাধান ও টিপস</td><td>প্রোডাক্ট ব্যবহারের টিপস</td><td>টিপস ইনফোগ্রাফিক</td></tr>
+                <tr><td><strong>দিন ৩</strong></td><td>কাস্টমার রিভিউ ও ফিডব্যাক শেয়ার</td><td>কাস্টমার রিভিউ/ফিডব্যাক</td><td>রিভিউ স্ক্রিনশট ফ্রেম</td></tr>
+                <tr><td><strong>দিন ৪</strong></td><td>আকর্ষণীয় কম্বো বা ডিসকাউন্ট অফার</td><td>অফার ও ডিসকাউন্ট</td><td>অফার ব্যানার টেমপ্লেট</td></tr>
+                <tr><td><strong>দিন ৫</strong></td><td>প্যাকিং বা প্রোডাক্ট তৈরির পেছনের গল্প</td><td>বিহাইন্ড দ্য সিনস</td><td>রিলস / শর্ট ভিডিও</td></tr>
+                <tr><td><strong>দিন ৬</strong></td><td>অডিয়েন্সের মতামত জানতে প্রশ্ন পোস্ট</td><td>প্রশ্ন ও এনগেজমেন্ট পোস্ট</td><td>পোল বা প্রশ্ন কার্ড</td></tr>
+                <tr><td><strong>দিন ৭</strong></td><td>ক্যাশ অন ডেলিভারি ও রিটার্ন পলিসি</td><td>ডেলিভারি ও বিশ্বাস তৈরি</td><td>ট্রাস্ট ব্যাজ পোস্ট</td></tr>
+                <tr><td><strong>দিন ৮</strong></td><td>নতুন আরেকটি প্রোডাক্টের বিস্তারিত</td><td>নতুন প্রোডাক্ট লঞ্চ</td><td>প্রোডাক্ট ফিচার কার্ড</td></tr>
+                <tr><td><strong>দিন ৯</strong></td><td>স্টক শেষ হয়ে যাওয়ার সতর্কবার্তা</td><td>লিমিটেড স্টক/আর্জেন্সি</td><td>আর্জেন্সি ব্যানার</td></tr>
+                <tr><td><strong>দিন ১০</strong></td><td>প্রোডাক্ট আনবক্সিং বা ব্যবহারের ডেমো</td><td>প্রোডাক্ট ব্যবহারের টিপস</td><td>রিলস স্ক্রিপ্ট ব্যবহার</td></tr>
+                <tr><td><strong>দিন ১১</strong></td><td>সাপ্তাহিক ফ্ল্যাশ সেল ঘোষণা</td><td>অফার ও ডিসকাউন্ট</td><td>ফ্ল্যাশ সেল টেমপ্লেট</td></tr>
+                <tr><td><strong>দিন ১২</strong></td><td>রিপিট কাস্টমারের অভিজ্ঞতা শেয়ার</td><td>কাস্টমার রিভিউ/ফিডব্যাক</td><td>টেস্টিমোনিয়াল কার্ড</td></tr>
+                <tr><td><strong>দিন ১৩</strong></td><td>বহুল বিক্রিত প্রোডাক্টের রিস্টক আপডেট</td><td>রিস্টক ও বেস্টসেলার</td><td>রিস্টক পোস্ট</td></tr>
+                <tr><td><strong>দিন ১৪</strong></td><td>মজার কুইজ বা 'কোনটি পছন্দ?' পোস্ট</td><td>প্রশ্ন ও এনগেজমেন্ট পোস্ট</td><td>কম্পারিজন (A vs B) কার্ড</td></tr>
+                <tr><td><strong>দিন ১৫</strong></td><td>সিজনাল বা উৎসবের স্পেশাল অফার</td><td>ফেস্টিভ্যাল অফার</td><td>ফেস্টিভ্যাল থিম টেমপ্লেট</td></tr>
+                <tr><td><strong>দিন ১৬</strong></td><td>প্রোডাক্টের কোয়ালিটি ও ম্যাটেরিয়াল পোস্ট</td><td>বিহাইন্ড দ্য সিনস</td><td>ক্লোজ-আপ ডিটেইল পোস্ট</td></tr>
+                <tr><td><strong>দিন ১৭</strong></td><td>দ্রুত হোম ডেলিভারির নিশ্চয়তা</td><td>ডেলিভারি ও বিশ্বাস তৈরি</td><td>ডেলিভারি ইনফো কার্ড</td></tr>
+                <tr><td><strong>দিন ১৮</strong></td><td>প্রোডাক্টের যত্ন নেওয়ার ৩টি উপায়</td><td>প্রোডাক্ট ব্যবহারের টিপস</td><td>ইনফোগ্রাফিক পোস্ট</td></tr>
+                <tr><td><strong>দিন ১৯</strong></td><td>ফ্রি ডেলিভারি বা গিফট অফার</td><td>অফার ও ডিসকাউন্ট</td><td>ফ্রি ডেলিভারি ব্যানার</td></tr>
+                <tr><td><strong>দিন ২০</strong></td><td>কাস্টমারদের পাঠানো ছবিসহ রিভিউ</td><td>কাস্টমার রিভিউ/ফিডব্যাক</td><td>কাস্টমার ফটো ফ্রেম</td></tr>
+                <tr><td><strong>দিন ২১</strong></td><td>মাত্র কয়েক পিস বাকি আছে—আর্জেন্সি</td><td>লিমিটেড স্টক/আর্জেন্সি</td><td>লাস্ট কল পোস্ট</td></tr>
+                <tr><td><strong>দিন ২২</strong></td><td>নতুন স্টকের আগাম ঝলক (Sneak Peek)</td><td>নতুন প্রোডাক্ট লঞ্চ</td><td>রিলস টিজার</td></tr>
+                <tr><td><strong>দিন ২৩</strong></td><td>পেজের ফলোয়ারদের জন্য কুপন ডিসকাউন্ট</td><td>অফার ও ডিসকাউন্ট</td><td>কুপন ভাউচার কার্ড</td></tr>
+                <tr><td><strong>দিন ২৪</strong></td><td>কাস্টমারদের সাধারণ প্রশ্নের উত্তর (FAQ)</td><td>ডেলিভারি ও বিশ্বাস তৈরি</td><td>FAQ স্লাইড পোস্ট</td></tr>
+                <tr><td><strong>দিন ২৫</strong></td><td>আমাদের সেরা ৩টি বেস্টসেলার প্রোডাক্ট</td><td>রিস্টক ও বেস্টসেলার</td><td>৩-গ্রিড শোকেস</td></tr>
+                <tr><td><strong>দিন ২৬</strong></td><td>প্রোডাক্ট কোয়ালিটি চেকিং ভিডিও</td><td>বিহাইন্ড দ্য সিনস</td><td>রিলস / স্টোরি হাইলাইট</td></tr>
+                <tr><td><strong>দিন ২৭</strong></td><td>ছুটির দিনের স্পেশাল কম্বো অফার</td><td>ফেস্টিভ্যাল অফার</td><td>উইকেন্ড কম্বো ব্যানার</td></tr>
+                <tr><td><strong>দিন ২৮</strong></td><td>কাস্টমারের সমস্যার গল্প ও সমাধান</td><td>কাস্টমার রিভিউ/ফিডব্যাক</td><td>স্টোরিটেলিং পোস্ট</td></tr>
+                <tr><td><strong>দিন ২৯</strong></td><td>মাসের শেষ ধামাকা ক্লিয়ারেন্স সেল</td><td>অফার ও ডিসকাউন্ট</td><td>ক্লিয়ারেন্স সেল পোস্ট</td></tr>
+                <tr><td><strong>দিন ৩০</strong></td><td>পরবর্তী মাসের চমকের ঘোষণা ও ধন্যবাদ</td><td>প্রশ্ন ও এনগেজমেন্ট পোস্ট</td><td>থ্যাংক ইউ পোস্ট</td></tr>
+            </tbody>
+        </table>
+
+        <!-- MODULE 2: 100 CAPTIONS -->
+        <div id="module-2" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ২: ১০০টি রেডি বাংলা ক্যাপশন ব্যাংক</h2>
+                <p class="text-slate-300 text-sm mt-1">১০টি ক্যাটাগরি × ১০টি ক্যাপশন (প্রতিটি ক্যাপশনের পাশের "কপি" বাটনে ক্লিক করে সরাসরি কপি করুন)</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <h3 id="cap-cat-1" class="category-title">ক্যাটাগরি ১: নতুন প্রোডাক্ট লঞ্চ (১ - ১০)</h3>
+        <div class="item-card copyable-item"><strong>১.</strong> অপেক্ষার অবসান! আমাদের নতুন কালেকশন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন স্টকে। প্রিমিয়াম কোয়ালিটি আর ইউনিক ডিজাইনের দারুণ কম্বিনেশন। দাম: মাত্র ৳<span class="placeholder-tag">[দাম]</span>। অর্ডার করতে ইনবক্স করুন অথবা কমেন্টে "চাই" লিখুন।</div>
+        <div class="item-card copyable-item"><strong>২.</strong> এবারের সিজনে আপনার স্টাইল বদলে দিতে চলে এসেছে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">✨</span> বিশেষত্ব: <span class="placeholder-tag">[বৈশিষ্ট্য ১]</span>, <span class="placeholder-tag">[বৈশিষ্ট্য ২]</span>। সীমিত সংখ্যক পিস আনা হয়েছে। আজই আপনারটি বুক করে ফেলুন!</div>
+        <div class="item-card copyable-item"><strong>৩.</strong> যারা একটু ভিন্ন কিছু খুঁজছেন, তাদের জন্য আমাদের নতুন সংযোজন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। একবার ব্যবহার করলেই এর প্রেমে পড়ে যাবেন। মূল্য: ৳<span class="placeholder-tag">[দাম]</span> (সারা দেশে ক্যাশ অন ডেলিভারি)। ইনবক্সে নক দিন।</div>
+        <div class="item-card copyable-item"><strong>৪.</strong> নতুন প্রোডাক্ট লঞ্চ উপলক্ষে প্রথম ২০ জন ক্রেতার জন্য থাকছে বিশেষ ছাড়! <span class="emoji">🎉</span> প্রোডাক্ট: <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। অফার প্রাইস: ৳<span class="placeholder-tag">[অফার দাম]</span> (রেগুলার ৳<span class="placeholder-tag">[আগের দাম]</span>)। অর্ডার করতে দ্রুত ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৫.</strong> আপনাদের অসংখ্য অনুরোধে অবশেষে আমরা নিয়ে এলাম <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! কোয়ালিটি নিয়ে কোনো আপস করা হয়নি। ছবির সাথে হুবহু মিল পাবেন ইনশাআল্লাহ। বিস্তারিত জানতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৬.</strong> একদম ফ্রেশ স্টক! মাত্রই আমাদের পেজে যুক্ত হলো <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। কালার/সাইজ: <span class="placeholder-tag">[অপশনসমূহ]</span>। নিজের জন্য বা প্রিয়জনকে গিফট দেওয়ার জন্য সেরা একটি প্রোডাক্ট।</div>
+        <div class="item-card copyable-item"><strong>৭.</strong> প্রতিদিন একই জিনিস ব্যবহার করতে বিরক্ত? ট্রাই করুন আমাদের লেটেস্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! সহজ ব্যবহার, দীর্ঘস্থায়ী এবং বাজেট-ফ্রেন্ডলি—মাত্র ৳<span class="placeholder-tag">[দাম]</span>। অর্ডার কনফার্ম করতে নাম ও ঠিকানা ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৮.</strong> লঞ্চিং ডে স্পেশাল! আজ <span class="placeholder-tag">[তারিখ]</span> থেকে পাওয়া যাচ্ছে আমাদের বহুল প্রতীক্ষিত <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। স্টক ফুরিয়ে যাওয়ার আগেই আপনার পছন্দের রঙটি বেছে নিন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>৯.</strong> নিখুঁত ফিনিশিং আর দারুণ টেকসই <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন আপনার হাতের নাগালে। ঢাকার ভেতরে ডেলিভারি চার্জ ৳<span class="placeholder-tag">[চার্জ]</span> এবং ঢাকার বাইরে ৳<span class="placeholder-tag">[চার্জ]</span>। অর্ডার করতে পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>১০.</strong> নতুন কী এলো? দেখে নিন আমাদের একদম নতুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! যারা কোয়ালিটি বুঝেন, তাদের প্রথম পছন্দ হবে এটি। দাম: ৳<span class="placeholder-tag">[দাম]</span>। ইনবক্স খোলা আছে!</div>
+
+        <h3 id="cap-cat-2" class="category-title">ক্যাটাগরি ২: অফার ও ডিসকাউন্ট (১১ - ২০)</h3>
+        <div class="item-card copyable-item"><strong>১১.</strong> ধামাকা ডিসকাউন্ট অফার! <span class="emoji">🔥</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন পাচ্ছেন পুরো <span class="placeholder-tag">[শতাংশ]</span>% ছাড়ে! আগের দাম: ৳<span class="placeholder-tag">[আগের দাম]</span>, অফার দাম: মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span>! অফার চলবে <span class="placeholder-tag">[তারিখ]</span> পর্যন্ত। এখনই ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>১২.</strong> আজকের জন্য ডেলিভারি চার্জ একদম ফ্রি! <span class="emoji">🚚</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করলেই সারা বাংলাদেশে হোম ডেলিভারি পাচ্ছেন সম্পূর্ণ ফ্রিতে। সুযোগটি হাতছাড়া না করতে এখনি "অর্ডার" লিখে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>১৩.</strong> বাই ওয়ান গেট ওয়ান (Buy 1 Get 1) অফার! <span class="emoji">🎁</span> একটি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কিনলেই সাথে পাচ্ছেন আরেকটি <span class="placeholder-tag">[ফ্রি প্রোডাক্ট]</span> একদম ফ্রি! স্টক সীমিত, অফার শেষ হওয়ার আগেই লুফে নিন।</div>
+        <div class="item-card copyable-item"><strong>১৪.</strong> মেগা কম্বো অফার! এক প্যাকেজেই সব সমাধান। <span class="placeholder-tag">[প্রোডাক্ট ১]</span> + <span class="placeholder-tag">[প্রোডাক্ট ২]</span> একসাথে নিলে পাচ্ছেন ৳<span class="placeholder-tag">[ছাড়]</span> টাকা সরাসরি ছাড়! কম্বো প্রাইস: মাত্র ৳<span class="placeholder-tag">[দাম]</span>। অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>১৫.</strong> উইকেন্ড ফ্ল্যাশ সেল! শুধুমাত্র শুক্র ও শনিবারের জন্য আমাদের বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এ থাকছে ফ্ল্যাট ৳<span class="placeholder-tag">[ছাড়]</span> ডিসকাউন্ট। দাম মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span>। রাত ১২টার আগেই অর্ডার কনফার্ম করুন!</div>
+        <div class="item-card copyable-item"><strong>১৬.</strong> প্রথম ১০০ জন ক্রেতার জন্য স্পেশাল কুপন! <span class="emoji">🎟️</span> ইনবক্সে "SAVE20" কোডটি পাঠালেই <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর ওপর পাবেন বিশেষ মূল্যছাড়। আজই আপনার অর্ডারটি প্লেস করুন।</div>
+        <div class="item-card copyable-item"><strong>১৭.</strong> বাজেটের মধ্যেই প্রিমিয়াম কোয়ালিটি! ৳<span class="placeholder-tag">[দাম]</span> টাকার নিচে সেরা প্রোডাক্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। সাথে থাকছে ক্যাশ অন ডেলিভারি সুবিধা। প্রোডাক্ট হাতে পেয়ে টাকা পরিশোধ করবেন।</div>
+        <div class="item-card copyable-item"><strong>১৮.</strong> ২টি নিলেই ডেলিভারি ফ্রি + স্পেশাল গিফট! <span class="emoji">🎉</span> নিজের জন্য আর প্রিয়জনের জন্য একসাথে অর্ডার করুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। বিস্তারিত জানতে ইনবক্সে নক দিন।</div>
+        <div class="item-card copyable-item"><strong>১৯.</strong> ক্লিয়ারেন্স সেল চলছে! স্টকের শেষ কয়েকটি পিস <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> দেওয়া হচ্ছে একদম কেনা দামে—মাত্র ৳<span class="placeholder-tag">[দাম]</span>! পরে চাইলে আর এই দামে পাবেন না। দ্রুত ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>২০.</strong> সারপ্রাইজ গিফট অ্যালার্ট! <span class="emoji">🎀</span> আজকে ৳<span class="placeholder-tag">[ন্যূনতম অর্ডার]</span> টাকার বেশি অর্ডার করলেই প্রতিটি পার্সেলের সাথে থাকছে একটি আকর্ষণীয় সারপ্রাইজ গিফট। অর্ডার করতে পেজে মেসেজ দিন।</div>
+
+        <h3 id="cap-cat-3" class="category-title">ক্যাটাগরি ৩: কাস্টমার রিভিউ ও ফিডব্যাক (২১ - ৩০)</h3>
+        <div class="item-card copyable-item"><strong>২১.</strong> "প্রথমে ভেবেছিলাম ছবির মতো হবে না, হাতে পেয়ে আমি সত্যিই অবাক!" — <span class="placeholder-tag">[কাস্টমারের নাম]</span>, <span class="placeholder-tag">[এলাকা]</span> <span class="emoji">💛</span> আপনাদের এমন ভালোবাসাই আমাদের কাজের অনুপ্রেরণা। আপনিও <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিতে চাইলে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>২২.</strong> আলহামদুলিল্লাহ! আরও একজন হ্যাপি কাস্টমারের রিভিউ। <span class="emoji">🥰</span> কোয়ালিটি ভালো হলে কাস্টমার বারবার ফিরে আসেন—এটাই তার প্রমাণ। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে কমেন্টে "দাম" লিখুন।</div>
+        <div class="item-card copyable-item"><strong>২৩.</strong> কাস্টমারদের বিশ্বাসই আমাদের সবচেয়ে বড় পুঁজি। গত সপ্তাহে <span class="placeholder-tag">[সংখ্যা]</span>+ কাস্টমার আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিয়েছেন এবং সবাই দারুণ সন্তুষ্ট! আপনি কবে নিচ্ছেন? ইনবক্সে বিস্তারিত জানুন।</div>
+        <div class="item-card copyable-item"><strong>২৪.</strong> "ব্যবহার করার পর থেকে দারুণ রেজাল্ট পাচ্ছি, ধন্যবাদ ভাইয়া/আপু।" — <span class="placeholder-tag">[কাস্টমারের নাম]</span>। আপনার সমস্যার সমাধানেও আজই বেছে নিন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>২৫.</strong> রিপিট কাস্টমার যখন তৃতীয়বারের মতো অর্ডার করেন, তখন বুঝতে পারি আমরা সঠিক পথেই আছি! <span class="emoji">❤️</span> আমাদের বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন স্টকে আছে। অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>২৬.</strong> অনলাইনে কেনাকাটা করতে ভয় পান? আমাদের কাস্টমারদের রিভিউগুলো একবার দেখে নিন! <span class="emoji">👇</span> শতভাগ অথেনটিক প্রোডাক্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> পাচ্ছেন ক্যাশ অন ডেলিভারিতে।</div>
+        <div class="item-card copyable-item"><strong>২৭.</strong> "প্যাকেজিং থেকে শুরু করে প্রোডাক্টের মান—সবকিছু ১০/১০!" <span class="emoji">🌟</span> এমন রিভিউ পেলে সারাদিনের ক্লান্তি দূর হয়ে যায়। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিতে চাইলে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>২৮.</strong> শুধু আমাদের কথায় নয়, বিশ্বাস রাখুন আমাদের সম্মানিত ক্রেতাদের অভিজ্ঞতায়। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিয়ে কাস্টমাররা কী বলছেন দেখুন। অর্ডার করতে পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>২৯.</strong> প্রিয়জনকে গিফট দিয়ে কাস্টমার নিজেই খুশি! <span class="emoji">🎁</span> আপনিও প্রিয় মানুষকে চমকে দিতে অর্ডার করুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। দাম: ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৩০.</strong> ১০০% কাস্টমার স্যাটিসফ্যাকশন! কোনো অভিযোগ ছাড়াই আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন সবার পছন্দের তালিকায় শীর্ষে। আপনার অর্ডারটি কনফার্ম করতে ইনবক্স করুন।</div>
+
+        <h3 id="cap-cat-4" class="category-title">ক্যাটাগরি ৪: প্রোডাক্ট ব্যবহারের টিপস (৩১ - ৪০)</h3>
+        <div class="item-card copyable-item"><strong>৩১.</strong> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> ব্যবহার করার সঠিক নিয়ম জানেন তো? <span class="emoji">🤔</span> সেরা ফলাফল পেতে এটি <span class="placeholder-tag">[ব্যবহারের নিয়ম/সময়]</span> ব্যবহার করুন। এতে প্রোডাক্টটি দীর্ঘদিন ভালো থাকবে। অর্ডার করতে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৩২.</strong> এই ৩টি সাধারণ ভুলের কারণে আপনার <span class="placeholder-tag">[প্রোডাক্টের ধরন]</span> দ্রুত নষ্ট হয়ে যায়! <span class="emoji">❌</span> সমাধান হিসেবে ব্যবহার করুন আমাদের প্রিমিয়াম <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>, যা তৈরি হয়েছে উন্নত ম্যাটেরিয়াল দিয়ে।</div>
+        <div class="item-card copyable-item"><strong>৩৩.</strong> আপনার প্রতিদিনের কাজকে আরও সহজ করে তুলবে ছোট্ট এই <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">💡</span> কীভাবে ব্যবহার করবেন? খুব সহজ—মাত্র ২ মিনিটেই কাজ শেষ! দাম: ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৩৪.</strong> কেন সাধারণ প্রোডাক্টের বদলে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> বেছে নেবেন? ১. সময় বাঁচায়, ২. খরচ কমায়, ৩. ব্যবহার করা অত্যন্ত নিরাপদ। বিস্তারিত জানতে ইনবক্সে নক দিন।</div>
+        <div class="item-card copyable-item"><strong>৩৫.</strong> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> দীর্ঘদিন নতুনের মতো রাখতে চাইলে <span class="placeholder-tag">[যত্নের টিপস]</span> মেনে চলুন। ভালো মানের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কিনতে চাইলে আমাদের পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৩৬.</strong> মাত্র ৫ মিনিটেই পান পার্লার/প্রফেশনাল ফিনিশিং! <span class="emoji">✨</span> ঘরে বসেই সহজ সমাধান দিচ্ছে আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। আজই অর্ডার করুন, দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৩৭.</strong> অনেকেই প্রশ্ন করেন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কারা ব্যবহার করতে পারবেন? উত্তর: এটি সব বয়সের/ধরনের মানুষের জন্য একদম উপযোগী। কোনো ঝামেলা নেই।</div>
+        <div class="item-card copyable-item"><strong>৩৮.</strong> প্রো টিপস: <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর সাথে <span class="placeholder-tag">[অন্য প্রোডাক্ট]</span> ব্যবহার করলে দ্বিগুণ ভালো ফলাফল পাওয়া যায়! দুটি একসাথে কম্বো অফারে নিতে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৩৯.</strong> ব্যস্ত জীবনে নিজের/ঘরের যত্ন নেওয়ার সময় পান না? আপনার জন্যই আমাদের এই স্মার্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। এক ক্লিকেই সমাধান! অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৪০.</strong> সঠিক প্রোডাক্ট বেছে নেওয়া মানেই অর্ধেক কাজ এগিয়ে রাখা। আপনার প্রয়োজনের কথা মাথায় রেখেই আমরা এনেছি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। বিস্তারিত জানতে কমেন্ট করুন।</div>
+
+        <h3 id="cap-cat-5" class="category-title">ক্যাটাগরি ৫: বিহাইন্ড দ্য সিনস / প্যাকিং ও সোর্সিং (৪১ - ৫০)</h3>
+        <div class="item-card copyable-item"><strong>৪১.</strong> আপনাদের ভালোবাসার পার্সেলগুলো ঠিক এভাবেই যত্ন সহকারে প্যাকিং করা হয়! <span class="emoji">📦❤️</span> প্রতিটি প্রোডাক্ট ডেলিভারির আগে ভালোভাবে চেক করে নেওয়া হয়। আপনার অর্ডারটি দিতে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৪২.</strong> সরাসরি সেরা সোর্স থেকে বাছাই করে আনা হয়েছে আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! কোয়ালিটির ব্যাপারে আমরা এক বিন্দুও ছাড় দিই না। নিশ্চিন্তে অর্ডার করতে পারেন।</div>
+        <div class="item-card copyable-item"><strong>৪৩.</strong> আজকের ডেলিভারির জন্য পার্সেলগুলো রেডি! <span class="emoji">🚚</span> খুব শীঘ্রই পৌঁছে যাবে আপনাদের হাতে। আপনিও আপনার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে ইনবক্সে নক দিন।</div>
+        <div class="item-card copyable-item"><strong>৪৪.</strong> একটি নিখুঁত <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> আপনাদের হাতে পৌঁছে দেওয়ার পেছনে থাকে আমাদের টিমের অক্লান্ত পরিশ্রম। আমাদের ওপর ভরসা রাখার জন্য অসংখ্য ধন্যবাদ! <span class="emoji">🙏</span></div>
+        <div class="item-card copyable-item"><strong>৪৫.</strong> দেখুন কীভাবে প্রতিটি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর কোয়ালিটি চেক করা হচ্ছে! <span class="emoji">🔍</span> যাতে আপনি পান একদম ত্রুটিমুক্ত ও সেরা প্রোডাক্টটি। দাম: ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৪৬.</strong> সকাল থেকেই শুরু হয়ে গেছে আপনাদের অর্ডার প্রসেসিংয়ের কাজ! <span class="emoji">☕📦</span> আজকের মধ্যে অর্ডার করলে আগামীকালই ডেলিভারি পেয়ে যাবেন (ঢাকার ভেতরে)। ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৪৭.</strong> আমরা শুধু প্রোডাক্ট বিক্রি করি না, প্রতিটি পার্সেলের সাথে পাঠাই আমাদের ভালোবাসা ও বিশ্বস্ততা। আপনার পছন্দের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৪৮.</strong> নতুন স্টক আনবক্সিং চলছে! <span class="emoji">🎉</span> আপনাদের পছন্দের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> আবারও চলে এসেছে। কার কার লাগবে দ্রুত ইনবক্সে জানান!</div>
+        <div class="item-card copyable-item"><strong>৪৯.</strong> বৃষ্টি বা রোদ—যেকোনো আবহাওয়াতেই প্রোডাক্ট সুরক্ষিত রাখতে আমরা ব্যবহার করি মজবুত প্যাকেজিং। <span class="emoji">🛡️</span> নিশ্চিন্তে অর্ডার করুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৫০.</strong> কাস্টমারের হাসিই আমাদের আসল লাভ। প্রতিটি অর্ডার প্যাক করার সময় আমরা সেই কথাটাই মাথায় রাখি। <span class="emoji">😊</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিতে চাইলে পেজে মেসেজ দিন।</div>
+
+        <h3 id="cap-cat-6" class="category-title">ক্যাটাগরি ৬: লিমিটেড স্টক ও আর্জেন্সি (৫১ - ৬০)</h3>
+        <div class="item-card copyable-item"><strong>৫১.</strong> সতর্কবার্তা! <span class="emoji">⚠️</span> আমাদের বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর মাত্র <span class="placeholder-tag">[সংখ্যা]</span> পিস স্টকে বাকি আছে! আবার কবে আসবে নিশ্চিত নয়। হাতছাড়া করতে না চাইলে এখনি ইনবক্স করুন!</div>
+        <div class="item-card copyable-item"><strong>৫২.</strong> অফার শেষ হতে আর মাত্র <span class="placeholder-tag">[ঘণ্টা]</span> ঘণ্টা বাকি! <span class="emoji">⏳</span> ৳<span class="placeholder-tag">[অফার দাম]</span> টাকায় <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নেওয়ার এটাই শেষ সুযোগ। রাত ১২টার পর রেগুলার প্রাইস প্রযোজ্য হবে।</div>
+        <div class="item-card copyable-item"><strong>৫৩.</strong> লাস্ট কল! <span class="emoji">📢</span> <span class="placeholder-tag">[কালার/সাইজ]</span> ভ্যারিয়েন্টটি প্রায় শেষের দিকে। যারা নিতে চাচ্ছেন, দেরি না করে নাম ও ঠিকানা ইনবক্স করে বুকিং কনফার্ম করুন।</div>
+        <div class="item-card copyable-item"><strong>৫৪.</strong> গত ২ দিনেই ৮০% স্টক শেষ! <span class="emoji">🔥</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এত দ্রুত ফুরিয়ে যাবে ভাবিনি। শেষ কয়েকটি পিসের একটি নিজের করে নিতে দ্রুত মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৫৫.</strong> "পরে অর্ডার করব" ভেবে অনেকেই আগের বার মিস করেছিলেন! <span class="emoji">😔</span> এবার আর সেই ভুল করবেন না। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন স্টকে আছে, এখনি অর্ডার করুন।</div>
+        <div class="item-card copyable-item"><strong>৫৬.</strong> আজই শেষ দিন! <span class="emoji">🗓️</span> ফ্রি ডেলিভারি ও ডিসকাউন্ট অফারটি আজ রাত ১১:৫৯ মিনিটে বন্ধ হয়ে যাবে। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে এখনি ইনবক্সে "অর্ডার" লিখুন।</div>
+        <div class="item-card copyable-item"><strong>৫৭.</strong> স্টক আউট হওয়ার পথে! <span class="emoji">🏃‍♂️💨</span> মাত্র কয়েকজন ভাগ্যবান ক্রেতাই পাবেন এই স্পেশাল <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। আপনি কি তাদের একজন হতে চান? মেসেজ দিন!</div>
+        <div class="item-card copyable-item"><strong>৫৮.</strong> প্রাইস বেড়ে যাওয়ার আগেই লুফে নিন! <span class="emoji">📈</span> পরবর্তী লটে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর দাম বাড়তে পারে। তাই পুরনো দামে ৳<span class="placeholder-tag">[দাম]</span> টাকায় আজই নিয়ে নিন।</div>
+        <div class="item-card copyable-item"><strong>৫৯.</strong> হোল্ড করে রাখা সম্ভব হচ্ছে না, আগে আসলে আগে পাবেন ভিত্তিতে ডেলিভারি দেওয়া হচ্ছে! <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিতে চাইলে দ্রুত ঠিকানা ও ফোন নম্বর ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৬০.</strong> সময় ফুরিয়ে আসছে! <span class="emoji">⏰</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর ওপর চলমান <span class="placeholder-tag">[শতাংশ]</span>% ছাড় আর কিছুক্ষণের মধ্যেই শেষ হয়ে যাবে। দ্রুত সিদ্ধান্ত নিন!</div>
+
+        <h3 id="cap-cat-7" class="category-title">ক্যাটাগরি ৭: প্রশ্ন ও এনগেজমেন্ট পোস্ট (৬১ - ৭০)</h3>
+        <div class="item-card copyable-item"><strong>৬১.</strong> আপনার কোন কালারটি সবচেয়ে বেশি পছন্দ? <span class="emoji">🤔</span> A) <span class="placeholder-tag">[কালার ১]</span> নাকি B) <span class="placeholder-tag">[কালার ২]</span>? কমেন্টে A অথবা B লিখে জানান! <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>৬২.</strong> এক কথায় বলুন তো, অনলাইনে শপিং করার সময় কোন বিষয়টি আপনার কাছে সবচেয়ে গুরুত্বপূর্ণ? ১. প্রোডাক্টের কোয়ালিটি, ২. কম দাম, ৩. দ্রুত ডেলিভারি। কমেন্টে মতামত দিন! <span class="emoji">💬</span></div>
+        <div class="item-card copyable-item"><strong>৬৩.</strong> কুইজ টাইম! <span class="emoji">🎯</span> বলুন তো আমাদের পেজের সবচেয়ে জনপ্রিয় প্রোডাক্ট কোনটি? সঠিক উত্তরদাতাদের মধ্য থেকে একজন পাবেন বিশেষ ডিসকাউন্ট কুপন!</div>
+        <div class="item-card copyable-item"><strong>৬৪.</strong> আপনি কি <span class="placeholder-tag">[সমস্যা/অভ্যাস]</span> নিয়ে বিরক্ত? <span class="emoji">😫</span> হ্যাঁ হলে কমেন্টে "হ্যাঁ" লিখুন, আমাদের কাছে এর দারুণ একটি সমাধান আছে!</div>
+        <div class="item-card copyable-item"><strong>৬৫.</strong> গিফট দেওয়ার জন্য কোনটি সেরা হবে বলে আপনার মনে হয়? <span class="emoji">🎁</span> ১. <span class="placeholder-tag">[প্রোডাক্ট ১]</span>, ২. <span class="placeholder-tag">[প্রোডাক্ট ২]</span>। আপনার পছন্দ কমেন্টে জানান।</div>
+        <div class="item-card copyable-item"><strong>৬৬.</strong> সত্যি করে বলুন তো, মাসে কয়বার অনলাইন থেকে কেনাকাটা করেন? <span class="emoji">🛍️😄</span> কমেন্টে সংখ্যাটা লিখে যান!</div>
+        <div class="item-card copyable-item"><strong>৬৭.</strong> আমাদের পেজে নতুন আর কী ধরনের প্রোডাক্ট দেখতে চান? <span class="emoji">💡</span> আপনাদের পছন্দমতো প্রোডাক্ট আনতে চাই। কমেন্টে পরামর্শ দিন!</div>
+        <div class="item-card copyable-item"><strong>৬৮.</strong> শীত নাকি গরম—কোন সিজন আপনার বেশি পছন্দ? <span class="emoji">❄️☀️</span> (বিঃদ্রঃ আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কিন্তু সব সিজনেই সমান কার্যকরী!)</div>
+        <div class="item-card copyable-item"><strong>৬৯.</strong> আপনার এমন একজন বন্ধুকে মেনশন করুন, যার এই <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-টি খুব প্রয়োজন! <span class="emoji">👇😄</span></div>
+        <div class="item-card copyable-item"><strong>৭০.</strong> ১ থেকে ১০-এর মধ্যে আমাদের নতুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর ডিজাইনটিকে কত দেবেন? <span class="emoji">🌟</span> আপনার মূল্যবান রেটিং কমেন্টে জানান।</div>
+
+        <h3 id="cap-cat-8" class="category-title">ক্যাটাগরি ৮: ফেস্টিভ্যাল ও সিজনাল অফার (৭১ - ৮০)</h3>
+        <div class="item-card copyable-item"><strong>৭১.</strong> ঈদ স্পেশাল কালেকশন চলে এসেছে! <span class="emoji">🌙✨</span> ঈদের আনন্দ দ্বিগুণ করতে আজই সংগ্রহ করুন আমাদের এক্সক্লুসিভ <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। ঈদের আগেই নিশ্চিত ডেলিভারি পেতে দ্রুত অর্ডার করুন।</div>
+        <div class="item-card copyable-item"><strong>৭২.</strong> পহেলা বৈশাখের রঙিন শুভেচ্ছা! <span class="emoji">🌺</span> বৈশাখী সাজে নিজেকে রাঙাতে বেছে নিন আমাদের স্পেশাল <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। বৈশাখী অফারে পাচ্ছেন <span class="placeholder-tag">[শতাংশ]</span>% ছাড়! ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৭৩.</strong> ভালোবাসা দিবসে প্রিয়জনকে কী দেবেন ভাবছেন? <span class="emoji">❤️🎁</span> সেরা উপহার হতে পারে আমাদের প্রিমিয়াম <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। সাথে ফ্রি গিফট র‍্যাপিং! অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৭৪.</strong> ১১.১১ মেগা ক্যাম্পেইন শুরু! <span class="emoji">🎉🎊</span> বছরের সবচেয়ে বড় ডিসকাউন্টে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> পাচ্ছেন মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span> টাকায়! অফারটি মিস করবেন না, এখনি ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৭৫.</strong> শীতের আগমনে আপনার জন্য বিশেষ প্রস্তুতি! <span class="emoji">❄️🧣</span> শীতের রুক্ষতা/ঠান্ডা থেকে বাঁচতে ব্যবহার করুন আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। উইন্টার স্পেশাল প্রাইস: ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৭৬.</strong> গরমে স্বস্তি পেতে চান? <span class="emoji">☀️💦</span> এই তীব্র গরমে আপনার নিত্যসঙ্গী হোক আমাদের আরামদায়ক <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। অর্ডার করতে পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৭৭.</strong> বিজয় দিবস স্পেশাল অফার! <span class="emoji">🇧🇩</span> ১৬ই ডিসেম্বর উপলক্ষে আমাদের সব প্রোডাক্টে থাকছে ১৬% বিশেষ ছাড়! <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে ইনবক্সে নক দিন।</div>
+        <div class="item-card copyable-item"><strong>৭৮.</strong> পূজা স্পেশাল ধামাকা! <span class="emoji">🪔✨</span> উৎসবের আমেজে নিজেকে সাজিয়ে তুলুন আমাদের নতুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> দিয়ে। সীমিত সময়ের অফারে অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৭৯.</strong> নতুন বছরকে বরণ করে নিন নতুন স্টাইলে! <span class="emoji">🎊</span> নিউ ইয়ার উপলক্ষে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কিনলেই পাচ্ছেন ফ্রি হোম ডেলিভারি। অর্ডার করতে নাম ও ঠিকানা দিন।</div>
+        <div class="item-card copyable-item"><strong>৮০.</strong> রমজান মোবারক! <span class="emoji">🕌</span> পবিত্র রমজানে আপনার প্রতিদিনের কাজ সহজ করতে আমরা দিচ্ছি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এ বিশেষ ছাড়। ঘরে বসেই অর্ডার করুন।</div>
+
+        <h3 id="cap-cat-9" class="category-title">ক্যাটাগরি ৯: ডেলিভারি ও বিশ্বাস তৈরি (৮১ - ৯০)</h3>
+        <div class="item-card copyable-item"><strong>৮১.</strong> এক টাকাও অগ্রিম দিতে হবে না! <span class="emoji">🤝</span> সম্পূর্ণ ক্যাশ অন ডেলিভারিতে (COD) অর্ডার করুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। ডেলিভারি ম্যানের সামনে প্রোডাক্ট চেক করে তারপর টাকা পরিশোধ করবেন।</div>
+        <div class="item-card copyable-item"><strong>৮২.</strong> আমাদের রিটার্ন ও এক্সচেঞ্জ পলিসি একদম সহজ! <span class="emoji">🔄</span> প্রোডাক্টে কোনো সমস্যা থাকলে বা ছবির সাথে মিল না পেলে <span class="placeholder-tag">[দিন]</span> দিনের মধ্যে সহজেই রিটার্ন বা এক্সচেঞ্জ করতে পারবেন।</div>
+        <div class="item-card copyable-item"><strong>৮৩.</strong> সারা বাংলাদেশের যেকোনো প্রান্তে হোম ডেলিভারি! <span class="emoji">🇧🇩🚚</span> ঢাকার ভেতরে মাত্র ২৪-৪৮ ঘণ্টায় এবং ঢাকার বাইরে ২-৩ দিনের মধ্যে পৌঁছে যাবে আপনার পছন্দের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৮৪.</strong> অনলাইনে প্রতারিত হওয়ার দিন শেষ! <span class="emoji">💯</span> আমরা শতভাগ অরিজিনাল <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> সরবরাহ করি। প্রোডাক্ট হাতে পেয়ে কোয়ালিটি যাচাই করার পূর্ণ স্বাধীনতা আপনার আছে।</div>
+        <div class="item-card copyable-item"><strong>৮৫.</strong> আপনার টাকা নিরাপদ, আপনার পছন্দ সুরক্ষিত। <span class="emoji">🛡️</span> আমাদের পেজ থেকে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করলে পাচ্ছেন মানি-ব্যাক গ্যারান্টি। বিস্তারিত জানতে ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৮৬.</strong> কেন হাজারো কাস্টমার আমাদের ওপর ভরসা রাখেন? <span class="emoji">✅</span> ১০০% অথেনটিক প্রোডাক্ট, <span class="emoji">✅</span> দ্রুততম হোম ডেলিভারি, <span class="emoji">✅</span> ২৪/৭ কাস্টমার সাপোর্ট। আজই অর্ডার করুন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৮৭.</strong> অর্ডার করা এখন পানির মতো সহজ! <span class="emoji">📱</span> কোনো ঝামেলা ছাড়াই শুধু আপনার নাম, সম্পূর্ণ ঠিকানা এবং মোবাইল নম্বর ইনবক্স করুন। আমরাই আপনার সাথে যোগাযোগ করব।</div>
+        <div class="item-card copyable-item"><strong>৮৮.</strong> ডেলিভারি চার্জ নিয়ে চিন্তা? আমরা দিচ্ছি সবচেয়ে কম ডেলিভারি চার্জে নিরাপদ হোম ডেলিভারি। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করতে পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>৮৯.</strong> প্রোডাক্ট পছন্দ না হলে ডেলিভারি চার্জ দিয়ে ফেরত দেওয়ার সুযোগ! <span class="emoji">😊</span> আমাদের প্রোডাক্টের কোয়ালিটির ওপর পূর্ণ বিশ্বাস আছে বলেই আমরা এই সুবিধা দিচ্ছি।</div>
+        <div class="item-card copyable-item"><strong>৯০.</strong> আপনার প্রতিটি অর্ডার আমাদের কাছে গুরুত্বপূর্ণ। অর্ডার কনফার্ম করার পর থেকে পার্সেল হাতে পাওয়া পর্যন্ত আমরা থাকব আপনার সাথে। <span class="emoji">❤️</span></div>
+
+        <h3 id="cap-cat-10" class="category-title">ক্যাটাগরি ১০: রিস্টক ও বেস্টসেলার (৯১ - ১০০)</h3>
+        <div class="item-card copyable-item"><strong>৯১.</strong> অবশেষে রিস্টক হলো! <span class="emoji">🎉</span> আপনাদের সবচেয়ে পছন্দের ও বহুল চাহিদাসম্পন্ন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> আবারও স্টকে ফিরে এসেছে! আগের বার যারা পাননি, তারা দ্রুত ইনবক্স করুন।</div>
+        <div class="item-card copyable-item"><strong>৯২.</strong> আমাদের পেজের অল-টাইম বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">🏆</span> এখন পর্যন্ত <span class="placeholder-tag">[সংখ্যা]</span>+ পিস বিক্রি হয়েছে। আপনি এখনো ট্রাই না করে থাকলে আজই অর্ডার করুন!</div>
+        <div class="item-card copyable-item"><strong>৯৩.</strong> রিস্টক হতে না হতেই অর্ডার আসা শুরু হয়ে গেছে! <span class="emoji">🔥</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কেন এত জনপ্রিয়, তা একবার ব্যবহার করলেই বুঝতে পারবেন। দাম: ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>৯৪.</strong> কাস্টমারদের চাপে আবারও আনতে বাধ্য হলাম! <span class="emoji">😅❤️</span> আমাদের সুপারহিট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> এখন সীমিত স্টকে পাওয়া যাচ্ছে। দেরি করলে আবারও স্টক আউট হয়ে যাবে!</div>
+        <div class="item-card copyable-item"><strong>৯৫.</strong> গত মাসের নাম্বার ওয়ান বেস্টসেলার প্রোডাক্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">⭐</span> কোয়ালিটি এবং দামের দিক থেকে এর কোনো তুলনা হয় না। অর্ডার করতে কমেন্টে "চাই" লিখুন।</div>
+        <div class="item-card copyable-item"><strong>৯৬.</strong> গুড নিউজ! <span class="emoji">📢</span> স্টক আউট হয়ে যাওয়া <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর নতুন শিপমেন্ট চলে এসেছে। সব কালার ও সাইজ এখন অ্যাভেইলেবল। এখনি বুকিং দিন!</div>
+        <div class="item-card copyable-item"><strong>৯৭.</strong> যারা সেরাটা খোঁজেন, তাদের জন্য আমাদের বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। একবার কিনলে বারবার কিনতে মন চাইবে। সারা দেশে ক্যাশ অন ডেলিভারি। ইনবক্স করুন!</div>
+        <div class="item-card copyable-item"><strong>৯৮.</strong> আবারও স্টকে! <span class="emoji">🥳</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর চাহিদা আকাশচুম্বী। স্টক শেষ হওয়ার আগেই আপনার পছন্দের পিসটি নিশ্চিত করুন।</div>
+        <div class="item-card copyable-item"><strong>৯৯.</strong> আমাদের সেরা ৫টি বেস্টসেলারের মধ্যে শীর্ষে আছে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">🥇</span> দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>। অর্ডার করতে পেজে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>১০০.</strong> ধন্যবাদ সবাইকে আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-কে বেস্টসেলার বানানোর জন্য! <span class="emoji">🙏</span> নতুন রিস্টক থেকে আপনার অর্ডারটি প্লেস করতে এখনি ইনবক্সে নক দিন।</div>
+
+        <!-- MODULE 3: 30 AD COPIES -->
+        <div id="module-3" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৩: ৩০টি Facebook অ্যাড কপি টেমপ্লেট</h2>
+                <p class="text-slate-300 text-sm mt-1">৫টি পরীক্ষিত সেলস অ্যাঙ্গেল × ৬টি করে রেডি অ্যাড কপি</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <h3 id="ad-ang-1" class="category-title">অ্যাঙ্গেল ১: সমস্যা → সমাধান (১ - ৬)</h3>
+        <div class="item-card copyable-item"><strong>অ্যাড ১:</strong> প্রতিদিন <span class="placeholder-tag">[সমস্যা]</span> নিয়ে বিরক্ত? <span class="emoji">😩</span> আর চিন্তা নেই! আপনার এই সমস্যার স্থায়ী সমাধান নিয়ে এসেছে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। <span class="emoji">✅</span> ব্যবহার করা সহজ, <span class="emoji">✅</span> মাত্র <span class="placeholder-tag">[সময়]</span>-এ দারুণ ফলাফল, <span class="emoji">✅</span> দীর্ঘস্থায়ী ও সাশ্রয়ী। আজই অর্ডার করুন, দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>। সারা দেশে ক্যাশ অন ডেলিভারি! <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২:</strong> <span class="placeholder-tag">[সমস্যা]</span>-এর কারণে কি আপনার প্রতিদিন সময় নষ্ট হচ্ছে? <span class="emoji">⏳</span> হাজারো মানুষের মতো আপনিও বেছে নিন আমাদের স্মার্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। বিশেষ ছাড়ে এখন মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span> (রেগুলার ৳<span class="placeholder-tag">[আগের দাম]</span>)। অর্ডার করতে নিচের "Order Now" বাটনে ক্লিক করুন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৩:</strong> সাধারণ <span class="placeholder-tag">[প্রোডাক্টের ধরন]</span> ব্যবহার করে টাকা নষ্ট করছেন? <span class="emoji">💸</span> একবার ব্যবহার করে দেখুন আমাদের প্রিমিয়াম <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। এক টাকাও অগ্রিম ছাড়া হোম ডেলিভারি। স্টক ফুরিয়ে যাওয়ার আগেই অর্ডার কনফার্ম করুন!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৪:</strong> ঘরে বসেই <span class="placeholder-tag">[কাঙ্ক্ষিত ফলাফল]</span> পেতে চান? <span class="emoji">✨</span> কোনো বাড়তি খরচ বা ঝামেলা ছাড়াই এখন তা সম্ভব <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর মাধ্যমে। ১০০% অরিজিনাল, <span class="placeholder-tag">[দিন]</span> দিনের রিটার্ন পলিসি। এখনি অর্ডার করতে নিচে ক্লিক করুন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৫:</strong> <span class="placeholder-tag">[টার্গেট অডিয়েন্স]</span>-দের প্রতিদিনের সবচেয়ে বড় সমস্যার সহজ সমাধান! <span class="emoji">💡</span> আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> একবার সাথে রাখলে আর কোনো দুশ্চিন্তা থাকবে না। অফার প্রাইস: ৳<span class="placeholder-tag">[দাম]</span>। দ্রুত অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৬:</strong> কেন <span class="placeholder-tag">[সমস্যা]</span> নিয়ে কষ্ট করবেন, যখন সমাধান হাতের মুঠোয়? <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> ব্যবহার করে আজই আপনার জীবনকে আরও আরামদায়ক করুন। আজ অর্ডার করলেই ফ্রি ডেলিভারি!</div>
+
+        <h3 id="ad-ang-2" class="category-title">অ্যাঙ্গেল ২: অফার ও আর্জেন্সি (৭ - ১২)</h3>
+        <div class="item-card copyable-item"><strong>অ্যাড ৭:</strong> <span class="emoji">🚨</span> ফ্ল্যাশ সেল অ্যালার্ট! আমাদের বেস্টসেলার <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এ চলছে পুরো <span class="placeholder-tag">[শতাংশ]</span>% ডিসকাউন্ট! আগের দাম ৳<span class="placeholder-tag">[আগের দাম]</span> <span class="emoji">❌</span>, আজকের দাম মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span> <span class="emoji">✅</span>। অফার চলবে শুধু আজ রাত ১২টা পর্যন্ত। এখনি অর্ডার করুন!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৮:</strong> একটির দামে দুটি! <span class="emoji">🎁</span> আজকে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করলেই সাথে পাচ্ছেন আরেকটি <span class="placeholder-tag">[ফ্রি প্রোডাক্ট]</span> সম্পূর্ণ ফ্রি! স্টক খুবই সীমিত, মাত্র <span class="placeholder-tag">[সংখ্যা]</span>টি প্যাকেজ বাকি আছে। সুযোগটি লুফে নিতে ক্লিক করুন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৯:</strong> সারা বাংলাদেশে ডেলিভারি চার্জ একদম ফ্রি! <span class="emoji">🚚</span> শুধুমাত্র এই সপ্তাহের জন্য <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডারে কোনো ডেলিভারি চার্জ লাগবে না। প্রোডাক্ট হাতে পেয়ে টাকা পরিশোধ করবেন। অর্ডার করতে মেসেজ দিন!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১০:</strong> মেগা কম্বো অফার! ৳<span class="placeholder-tag">[ছাড়]</span> টাকা সাশ্রয় করুন! <span class="emoji">💰</span> <span class="placeholder-tag">[প্রোডাক্ট ১]</span> + <span class="placeholder-tag">[প্রোডাক্ট ২]</span> একসাথে নিলে পাচ্ছেন অবিশ্বাস্য ডিসকাউন্ট। কম্বো প্রাইস মাত্র ৳<span class="placeholder-tag">[দাম]</span>। অফার শেষ হওয়ার আগেই অর্ডার প্লেস করুন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১১:</strong> সতর্কবার্তা: স্টক প্রায় শেষ! <span class="emoji">⚠️</span> গত ৩ দিনে <span class="placeholder-tag">[সংখ্যা]</span>+ পিস বিক্রি হওয়ার পর আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর শেষ কয়েকটি পিস বাকি আছে। আবার স্টক আসতে ১ মাস সময় লাগবে। এখনি বুক করুন!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১২:</strong> স্পেশাল গিফট ভাউচার! <span class="emoji">🎟️</span> আজকে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অর্ডার করলেই প্রতিটি পার্সেলের সাথে থাকছে আকর্ষণীয় সারপ্রাইজ গিফট। দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>। "Shop Now" বাটনে ক্লিক করুন।</div>
+
+        <h3 id="ad-ang-3" class="category-title">অ্যাঙ্গেল ৩: সোশ্যাল প্রুফ ও কাস্টমার রিভিউ (১৩ - ১৮)</h3>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৩:</strong> "প্রোডাক্টটি হাতে পেয়ে আমি মুগ্ধ, কোয়ালিটি এক কথায় অসাধারণ!" — <span class="placeholder-tag">[কাস্টমারের নাম]</span> <span class="emoji">⭐⭐⭐⭐⭐</span> ইতিমধ্যে <span class="placeholder-tag">[সংখ্যা]</span>+ কাস্টমার আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> ব্যবহার করে দারুণ সন্তুষ্ট। আপনিও নিশ্চিন্তে অর্ডার করুন!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৪:</strong> কেন <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> আমাদের পেজের নাম্বার ওয়ান বেস্টসেলার? <span class="emoji">🏆</span> কারণ এর প্রিমিয়াম কোয়ালিটি আর সাশ্রয়ী দাম! আজই আপনারটি অর্ডার করুন, দাম মাত্র ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৫:</strong> অনলাইনে অর্ডার করতে ভয় পান? আমাদের কাস্টমারদের অভিজ্ঞতা দেখুন! <span class="emoji">👀</span> ১০০% অরিজিনাল <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> পৌঁছে যাবে আপনার ঠিকানায়। পছন্দ না হলে সাথে সাথে রিটার্ন করার সুযোগ!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৬:</strong> প্রতিদিন শত শত পার্সেল ডেলিভারি হচ্ছে সারা বাংলাদেশে! <span class="emoji">📦🇧🇩</span> সবার পছন্দের শীর্ষে এখন আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। বিশেষ ছাড়ে অর্ডার করতে এখনি মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৭:</strong> রিপিট কাস্টমারদের প্রথম পছন্দ <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">❤️</span> একবার যারা নিয়েছেন, তারা পরিবারের সবার জন্য আবার অর্ডার করছেন। দাম: ৳<span class="placeholder-tag">[দাম]</span>। অর্ডার করুন এখনই <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৮:</strong> ৪.৯/৫ কাস্টমার রেটিং প্রাপ্ত আমাদের এক্সক্লুসিভ <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>! <span class="emoji">🌟</span> ছবির সাথে হুবহু মিল পাবেন গ্যারান্টি। সারা দেশে হোম ডেলিভারি। বিস্তারিত জানতে ক্লিক করুন।</div>
+
+        <h3 id="ad-ang-4" class="category-title">অ্যাঙ্গেল ৪: ফিচার, কোয়ালিটি ও খরচের তুলনা (১৯ - ২৪)</h3>
+        <div class="item-card copyable-item"><strong>অ্যাড ১৯:</strong> মার্কেটের সস্তা ও নকল প্রোডাক্ট কিনে প্রতারিত হবেন না! <span class="emoji">🚫</span> আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> তৈরি হয়েছে ১০০% অরিজিনাল ম্যাটেরিয়াল দিয়ে। প্রিমিয়াম কোয়ালিটি এখন বাজেটের মধ্যেই—মাত্র ৳<span class="placeholder-tag">[দাম]</span>।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২০:</strong> একটি প্রোডাক্টেই পান ৩টি দারুণ সুবিধা! <span class="emoji">✨</span> ১. <span class="placeholder-tag">[সুবিধা ১]</span>, ২. <span class="placeholder-tag">[সুবিধা ২]</span>, ৩. <span class="placeholder-tag">[সুবিধা ৩]</span>। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> আপনার টাকা ও সময় দুটোই বাঁচাবে। নিচে ক্লিক করুন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২১:</strong> বাইরে <span class="placeholder-tag">[সার্ভিস/বিকল্পের নাম]</span> করতে প্রতি মাসে হাজার হাজার টাকা খরচ করছেন? <span class="emoji">💸</span> এখন ঘরে বসেই মাত্র ৳<span class="placeholder-tag">[দাম]</span> টাকায় সারাজীবনের সমাধান পান <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর মাধ্যমে!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২২:</strong> নিখুঁত ডিজাইন, প্রিমিয়াম ফিনিশিং এবং টেকসই গ্যারান্টি! <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর প্রতিটি ডিটেইলস আপনাকে মুগ্ধ করবে। ক্যাশ অন ডেলিভারিতে অর্ডার করতে মেসেজ দিন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৩:</strong> কেন আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অন্য সবার চেয়ে আলাদা? কারণ আমরা কোয়ালিটি চেক না করে কোনো প্রোডাক্ট ডেলিভারি দিই না। সহজ রিটার্ন পলিসিসহ অর্ডার করতে ক্লিক করুন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৪:</strong> প্রিমিয়াম লুক, কিন্তু দাম একদম হাতের নাগালে! <span class="emoji">😍</span> মাত্র ৳<span class="placeholder-tag">[দাম]</span> টাকায় পেয়ে যান আমাদের লেটেস্ট <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>। ঢাকার ভেতরে ২৪ ঘণ্টায় ডেলিভারি।</div>
+
+        <h3 id="ad-ang-5" class="category-title">অ্যাঙ্গেল ৫: রিটার্গেটিং ও বিশ্বাস তৈরি (২৫ - ৩০)</h3>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৫:</strong> আপনি আমাদের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> দেখেছিলেন, কিন্তু অর্ডারটি কনফার্ম করেননি! <span class="emoji">👀</span> কোনো প্রশ্ন থাকলে ইনবক্সে মেসেজ দিন। আজ অর্ডার করলে পাচ্ছেন স্পেশাল ডিসকাউন্ট!</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৬:</strong> এখনো ভাবছেন অর্ডার করবেন কি না? <span class="emoji">🤔</span> আমাদের প্রোডাক্টে থাকছে ১০০% ক্যাশ অন ডেলিভারি। অর্থাৎ প্রোডাক্ট হাতে পেয়ে দেখে তারপর টাকা দেবেন! কোনো ঝুঁকি নেই। এখনি ক্লিক করুন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৭:</strong> আপনার পছন্দের <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর স্টক কিন্তু ফুরিয়ে আসছে! <span class="emoji">⏳</span> পরে চাইলে হয়তো এই দামে আর পাবেন না। আজই ৳<span class="placeholder-tag">[অফার দাম]</span> টাকায় অর্ডার নিশ্চিত করুন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৮:</strong> কেন এত মানুষ <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> কিনছে? একবার ট্রাই করেই দেখুন! পছন্দ না হলে <span class="placeholder-tag">[দিন]</span> দিনের মধ্যে রিটার্ন করার সুবিধা তো থাকছেই। <span class="emoji">😊</span> অর্ডার করতে ক্লিক করুন।</div>
+        <div class="item-card copyable-item"><strong>অ্যাড ২৯:</strong> আপনার কার্টে/ইনবক্সে <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> অপেক্ষা করছে! <span class="emoji">🛍️</span> আজকের মধ্যে অর্ডার কনফার্ম করলে ডেলিভারি চার্জে পাচ্ছেন ৫০% ছাড়! এখনি মেসেজ দিন <span class="emoji">👇</span></div>
+        <div class="item-card copyable-item"><strong>অ্যাড ৩০:</strong> একটি সঠিক সিদ্ধান্ত আপনার প্রতিদিনের কাজকে সহজ করে দিতে পারে। <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> নিয়ে আর দেরি করবেন না। সারা বাংলাদেশে দ্রুত হোম ডেলিভারি। এখনই অর্ডার করুন!</div>
+
+        <!-- MODULE 4: 50 OFFER IDEAS -->
+        <div id="module-4" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৪: ৫০টি সেলস অফার আইডিয়া ব্যাংক</h2>
+                <p class="text-slate-300 text-sm mt-1">সারা বছর সেল বাড়ানোর জন্য ৩০টি রেগুলার ও ২০টি ফেস্টিভ্যাল অফার</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <h3 class="category-title">রেগুলার ও সাপ্তাহিক অফার আইডিয়া (১ - ৩০)</h3>
+        <div class="item-card"><strong>১. ফ্রি ডেলিভারি অফার:</strong> ২টি প্রোডাক্ট একসাথে অর্ডার করলে সারা দেশে ডেলিভারি চার্জ ফ্রি।</div>
+        <div class="item-card"><strong>২. ফ্ল্যাট ডিসকাউন্ট:</strong> নির্দিষ্ট প্রোডাক্টের ওপর সরাসরি ৳১০০ বা ৳২০০ টাকা ছাড়।</div>
+        <div class="item-card"><strong>৩. ফার্স্ট অর্ডার ডিসকাউন্ট:</strong> প্রথমবার অর্ডারে ১০% বা ১৫% বিশেষ ছাড়।</div>
+        <div class="item-card"><strong>৪. বাই ওয়ান গেট ওয়ান (BOGO):</strong> একটি বড় প্রোডাক্ট কিনলে একটি ছোট প্রোডাক্ট ফ্রি।</div>
+        <div class="item-card"><strong>৫. Buy 2 Get 1 Free:</strong> ২টি প্রোডাক্ট কিনলে ৩য় প্রোডাক্টটি সম্পূর্ণ ফ্রি।</div>
+        <div class="item-card"><strong>৬. মেগা কম্বো প্যাক:</strong> ৩টি ভিন্ন প্রোডাক্ট একসাথে কম্বো বানিয়ে ২৫% কমে বিক্রি।</div>
+        <div class="item-card"><strong>৭. সারপ্রাইজ গিফট:</strong> ৳১,০০০+ অর্ডার করলে পার্সেলের সাথে আকর্ষণীয় গিফট ফ্রি।</div>
+        <div class="item-card"><strong>৮. উইকেন্ড ফ্ল্যাশ সেল:</strong> শুধুমাত্র শুক্রবার ও শনিবার রাত ১২টা পর্যন্ত বিশেষ ছাড়।</div>
+        <div class="item-card"><strong>৯. মিডনাইট সেল:</strong> রাত ১০টা থেকে রাত ২টা পর্যন্ত অর্ডারে অতিরিক্ত ১০% ছাড়।</div>
+        <div class="item-card"><strong>১০. পে-ডে (Pay-Day) অফার:</strong> মাসের ১ থেকে ৫ তারিখ (বেতনের সময়) স্পেশাল কম্বো অফার।</div>
+        <div class="item-card"><strong>১১. ক্লিয়ারেন্স সেল:</strong> মাসের ২৫ থেকে ৩০ তারিখ পুরনো স্টক কেনা দামে বিক্রি।</div>
+        <div class="item-card"><strong>১২. প্রথম ৫০ জন ক্রেতা:</strong> নতুন লঞ্চের পর প্রথম ৫০ জন অর্ডারকারীর জন্য বিশেষ দাম।</div>
+        <div class="item-card"><strong>十三. লয়্যালটি অফার:</strong> পুরনো কাস্টমাররা দ্বিতীয়বার অর্ডার করলে ১৫% ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>১৪. রেফারেল অফার:</strong> বন্ধুকে রেফার করলে উভয়েই পরের অর্ডারে ৳১০০ ছাড় পাবেন।</div>
+        <div class="item-card"><strong>১৫. রিভিউ রিওয়ার্ড:</strong> ছবিসহ রিভিউ দিলে পরের অর্ডারে ফ্রি হোম ডেলিভারি।</div>
+        <div class="item-card"><strong>১৬. মিস্ট্রি বক্স:</strong> ৳৪৯৯ বা ৳৯৯৯ টাকায় সারপ্রাইজ বক্স, যেখানে বেশি দামের পণ্য থাকবে।</div>
+        <div class="item-card"><strong>১৭. ফ্রি স্যাম্পল:</strong> মূল প্রোডাক্টের সাথে নতুন লঞ্চ হওয়া প্রোডাক্টের স্যাম্পল ফ্রি।</div>
+        <div class="item-card"><strong>১৮. গোপন কুপন কোড:</strong> পোস্টে দেওয়া কোড (VIP15) ইনবক্সে বললে বিশেষ ছাড়।</div>
+        <div class="item-card"><strong>১৯. বিকাশ/নগদ ক্যাশব্যাক:</strong> অগ্রিম পেমেন্ট করলে ডেলিভারি চার্জ ফ্রি বা ৫% ছাড়।</div>
+        <div class="item-card"><strong>২০. ফ্যামিলি বান্ডেল:</strong> একই প্রোডাক্ট ৩টি নিলে প্রতি পিসে ৳১৫০ ছাড়।</div>
+        <div class="item-card"><strong>২১. প্রি-অর্ডার অফার:</strong> নতুন স্টক আসার আগে প্রি-অর্ডার করলে ২০% ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>২২. স্টুডেন্ট স্পেশাল:</strong> স্টুডেন্ট আইডি কার্ড দেখালে বিশেষ মূল্যছাড়।</div>
+        <div class="item-card"><strong>২৩. বার্থডে স্পেশাল:</strong> কাস্টমারের জন্মদিনের মাসে অর্ডারে ফ্রি গিফট র‍্যাপিং।</div>
+        <div class="item-card"><strong>২৪. কমেন্ট উইনার:</strong> পোস্টে কমেন্টকারীদের মধ্য থেকে লটারিতে ৩ জনকে ৫০% ছাড়।</div>
+        <div class="item-card"><strong>২৫. ইনবক্স সিক্রেট ডিল:</strong> শুধু যারা ইনবক্সে নক দেবেন, তাদের জন্য গোপন ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>২৬. অ্যাড-অন ডিল:</strong> মূল প্রোডাক্টের সাথে অ্যাক্সেসরিজ মাত্র ৳৯৯ টাকায় নেওয়ার সুযোগ।</div>
+        <div class="item-card"><strong>২৭. ফ্রি গিফট র‍্যাপিং:</strong> গিফট হিসেবে অর্ডার করলে প্রিমিয়াম বক্স ও উইশ কার্ড ফ্রি।</div>
+        <div class="item-card"><strong>২৮. ক্যাশব্যাক ক্রেডিট:</strong> আজকের অর্ডারের ১০% টাকা পরের অর্ডারে ছাড় হিসেবে ব্যবহার।</div>
+        <div class="item-card"><strong>২৯. ২৪-ঘণ্টা স্টোরি ডিল:</strong> স্টোরিতে দেওয়া অফারটি শুধু ২৪ ঘণ্টার জন্য প্রযোজ্য।</div>
+        <div class="item-card"><strong>৩০. নো-রিস্ক ট্রায়াল:</strong> সন্তুষ্ট না হলে ৭ দিনের মধ্যে সম্পূর্ণ টাকা ফেরত গ্যারান্টি।</div>
+
+        <h3 class="category-title">ফেস্টিভ্যাল ও সিজনাল অফার আইডিয়া (৩১ - ৫০)</h3>
+        <div class="item-card"><strong>৩১. ঈদুল ফিতর চাঁদরাত অফার:</strong> ঈদের আগের ৩ দিন সেম-ডে ডেলিভারি ও কম্বো ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>৩২. ঈদুল আযহা স্পেশাল:</strong> কোরবানির ঈদে ফ্যামিলি প্যাক বা হোম প্রোডাক্টে বিশেষ ছাড়।</div>
+        <div class="item-card"><strong>৩৩. রমজান সেহরি আওয়ার সেল:</strong> ইফতারের পর থেকে সেহরি পর্যন্ত ফ্রি ডেলিভারি।</div>
+        <div class="item-card"><strong>৩৪. পহেলা বৈশাখ অফার:</strong> বৈশাখী কালেকশনে ১৪% বা ৳১৪৩১ কম্বো অফার।</div>
+        <div class="item-card"><strong>৩৫. পহেলা ফাল্গুন ও ভালোবাসা দিবস:</strong> কাপল কম্বো অফার—দুটি প্রোডাক্টে বিশেষ ছাড়।</div>
+        <div class="item-card"><strong>৩৬. ১১.১১ মেগা সেল:</strong> ১১ই নভেম্বর সব প্রোডাক্টে ১১% থেকে ৫০% পর্যন্ত ছাড়।</div>
+        <div class="item-card"><strong>৩৭. ১২.১২ ইয়ার-এন্ড সেল:</strong> বছরের শেষ বড় সেল—পুরনো কালেকশনে বিশাল ছাড়।</div>
+        <div class="item-card"><strong>৩৮. ব্ল্যাক ফ্রাইডে অফার:</strong> নভেম্বরের শেষ শুক্রবার ২৪ ঘণ্টার জন্য মেগা ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>৩৯. উইন্টার ওয়ার্মথ অফার:</strong> শীতের শুরুতে উইন্টার প্রোডাক্ট কম্বোতে ফ্রি ডেলিভারি।</div>
+        <div class="item-card"><strong>৪০. সামার কুল অফার:</strong> প্রচণ্ড গরমে আরামদায়ক প্রোডাক্টগুলোতে বিশেষ মূল্যছাড়।</div>
+        <div class="item-card"><strong>৪১. রেইনি ডে অফার:</strong> বৃষ্টির দিনে ঘরে বসে অর্ডার করলে বিশেষ ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>৪২. স্বাধীনতা দিবস (২৬শে মার্চ):</strong> ২৬% পর্যন্ত ছাড় বা ৳২৬ ডেলিভারি চার্জ।</div>
+        <div class="item-card"><strong>৪৩. বিজয় দিবস (১৬ই ডিসেম্বর):</strong> ১৬ই ডিসেম্বর উপলক্ষে ফ্ল্যাট ১৬% ডিসকাউন্ট।</div>
+        <div class="item-card"><strong>৪৪. দুর্গাপূজা উৎসব অফার:</strong> পূজার কেনাকাটায় ২টি প্রোডাক্ট কিনলে ১টি গিফট ফ্রি।</div>
+        <div class="item-card"><strong>৪৫. নিউ ইয়ার কাউন্টডাউন:</strong> ৩১শে ডিসেম্বর ও ১লা জানুয়ারি নতুন বছরের গিফট প্যাক।</div>
+        <div class="item-card"><strong>৪৬. মা দিবস (Mother's Day):</strong> মায়ের জন্য গিফট অর্ডারে স্পেশাল উইশ কার্ড ও ছাড়।</div>
+        <div class="item-card"><strong>৪৭. বাবা দিবস (Father's Day):</strong> বাবার জন্য উপযোগী প্রোডাক্টে ফ্রি ডেলিভারি।</div>
+        <div class="item-card"><strong>৪৮. বিশ্ব নারী দিবস (৮ই মার্চ):</strong> নারী ক্রেতাদের জন্য সব প্রোডাক্টে বিশেষ সম্মাননা ছাড়।</div>
+        <div class="item-card"><strong>৪৯. ক্রিকেট ম্যাচ ডে অফার:</strong> বাংলাদেশ দল জিতলে পরের ২৪ ঘণ্টা ফ্রি ডেলিভারি।</div>
+        <div class="item-card"><strong>৫০. পেজ অ্যানিভার্সারি সেল:</strong> পেজের জন্মদিন উপলক্ষে কাস্টমারদের জন্য থ্যাংক ইউ ছাড়।</div>
+
+        <!-- MODULE 5: 20 CANVA TEMPLATE GUIDES -->
+        <div id="module-5" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৫: ২০টি Canva এডিটেবল টেমপ্লেট লেআউট গাইড</h2>
+                <p class="text-slate-300 text-sm mt-1">প্রফেশনাল ডিজাইন তৈরির জন্য ১৫টি পোস্ট (১০৮০×১০৮০) ও ৫টি স্টোরি/রিলস (১০৮০×১৯২০) লেআউট (প্রতিটি লিংকে ক্লিক করলে সরাসরি Canva খুলবে)</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <div class="space-y-2.5">
+            <div class="item-card"><strong>১. নতুন প্রোডাক্ট লঞ্চ কার্ড:</strong> মাঝখানে বড় প্রোডাক্ট ছবি, উপরে বোল্ড বাংলায় "নতুন কালেকশন" ব্যাজ, নিচে দাম ও "Order Now" বাটন। (সাদা ও গাঢ় নীল থিম) — <a href="https://www.canva.com/templates/?query=new+arrival+product+sale+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>২. ফ্ল্যাশ সেল ব্যানার:</strong> বাম পাশে প্রোডাক্ট ছবি, ডান পাশে বড় করে "৩০% ছাড়!", নিচে লাল রঙের আর্জেন্সি স্ট্রিপ। (হলুদ ও লাল থিম) — <a href="https://www.canva.com/templates/?query=flash+sale+discount+banner+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৩. কাস্টমার রিভিউ ফ্রেম:</strong> উপরে ৫টি স্টার (<span class="emoji">⭐⭐⭐⭐⭐</span>), মাঝখানে মেসেঞ্জার রিভিউ স্ক্রিনশট বক্স, নিচে "১০০% হ্যাপি কাস্টমার"। (প্যাস্টেল পিঙ্ক/গ্রিন) — <a href="https://www.canva.com/templates/?query=customer+review+testimonial+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৪. কম্বো অফার ৩-গ্রিড:</strong> বাম দিকে ২টি ছোট প্রোডাক্ট (+ চিহ্ন দিয়ে), ডান দিকে বড় করে কম্বো প্রাইস ও সাশ্রয়ের পরিমাণ। (কমলা ও সাদা) — <a href="https://www.canva.com/templates/?query=product+bundle+combo+offer+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৫. ট্রাস্ট ও COD ব্যাজ পোস্ট:</strong> মাঝখানে প্রোডাক্ট, চারপাশে ৩টি আইকন—ক্যাশ অন ডেলিভারি, দ্রুত ডেলিভারি, সহজ রিটার্ন। (সবুজ ও সাদা) — <a href="https://www.canva.com/templates/?query=cash+on+delivery+product+features+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৬. খরচের তুলনা (Before vs After):</strong> বাম পাশে লাল ক্রস (<span class="emoji">❌</span>) দিয়ে সাধারণ প্রোডাক্ট, ডান পাশে সবুজ টিক (<span class="emoji">✅</span>) দিয়ে আপনার প্রোডাক্ট। — <a href="https://www.canva.com/templates/?query=before+and+after+comparison+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৭. ব্যবহারের ৩টি টিপস:</strong> উপরে শিরোনাম, নিচে ১, ২, ৩ নম্বর বক্সে সংক্ষিপ্ত টিপস এবং কোণায় প্রোডাক্টের ছবি। (ক্রিম ও বাদামি) — <a href="https://www.canva.com/templates/?query=3+tips+infographic+product+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৮. লিমিটেড স্টক / লাস্ট কল:</strong> ছবির কোণায় "মাত্র ৫ পিস বাকি!" স্টিকার, নিচে "স্টক আউট হওয়ার আগেই অর্ডার করুন"। (কালো ও লাল) — <a href="https://www.canva.com/templates/?query=limited+stock+last+chance+sale+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>৯. এনগেজমেন্ট পোল (A vs B):</strong> পাশাপাশি দুটি কালার বা ডিজাইন। উপরে লেখা "আপনার কোনটি পছন্দ? A নাকি B?"। — <a href="https://www.canva.com/templates/?query=this+or+that+poll+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১০. ফেস্টিভ্যাল স্পেশাল ব্যানার:</strong> ঈদ বা বৈশাখের আলপনা/আর্চ ফ্রেম ডিজাইন, মাঝখানে প্রোডাক্ট ও "উৎসবের বিশেষ ছাড়"। (সোনালি ও মেরুন) — <a href="https://www.canva.com/templates/?query=eid+mubarak+sale+offer+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১১. ফ্রি ডেলিভারি পোস্ট:</strong> উপরে ডেলিভারি ট্রাক আইকন, বোল্ড ফন্টে "সারা দেশে ফ্রি হোম ডেলিভারি!", নিচে প্রোডাক্ট। (নীল ও হলুদ) — <a href="https://www.canva.com/templates/?query=free+delivery+shipping+offer+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১২. বেস্টসেলার অ্যাওয়ার্ড:</strong> ছবির পাশে সোনালি মেডেল আইকন ("আমাদের নাম্বার ১ বেস্টসেলার"), নিচে কাস্টমার রেটিং। — <a href="https://www.canva.com/templates/?query=best+seller+product+award+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৩. FAQ প্রশ্নোত্তর কার্ড:</strong> প্রশ্নবোধক চিহ্নের ব্যাকগ্রাউন্ডে ৩টি সাধারণ প্রশ্ন ও তার সংক্ষিপ্ত উত্তর। (সাদা ও টিল) — <a href="https://www.canva.com/templates/?query=faq+frequently+asked+questions+instagram+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৪. বিহাইন্ড দ্য সিনস ফ্রেম:</strong> পোলারয়েড ফটো ফ্রেমের মতো ডিজাইন, যেখানে পার্সেল প্যাকিংয়ের আসল ছবি বসবে। — <a href="https://www.canva.com/templates/?query=polaroid+photo+frame+behind+the+scenes+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৫. কুপন কোড ভাউচার:</strong> টিকিট বা ভাউচার আকৃতির বর্ডার, মাঝখানে ড্যাশ লাইনের ভেতর কুপন কোড (SAVE100)। — <a href="https://www.canva.com/templates/?query=discount+coupon+voucher+promo+code+post" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৬. স্টোরি - নতুন স্টক (১০৮০×১৯২০):</strong> ফুল-স্ক্রিন প্রোডাক্ট ফটো, উপরে "JUST ARRIVED" স্টিকার, নিচে "ইনবক্সে রিপ্লাই দিন"। — <a href="https://www.canva.com/templates/?query=new+arrival+product+instagram+story" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৭. স্টোরি - ২৪ ঘণ্টা ফ্ল্যাশ ডিল:</strong> উপরে কাউন্টডাউন স্টিকারের জায়গা, মাঝখানে প্রোডাক্ট, নিচে অফার দাম। — <a href="https://www.canva.com/templates/?query=24+hour+flash+sale+instagram+story" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৮. স্টোরি - কাস্টমার রিভিউ:</strong> স্ক্রিনশট বসানোর পরিচ্ছন্ন বক্স ও নিচে "আপনার রিভিউ আমাদের অনুপ্রেরণা"। — <a href="https://www.canva.com/templates/?query=customer+feedback+review+instagram+story" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>১৯. স্টোরি - পোল ও কুইজ:</strong> প্রোডাক্টের ছবির নিচে Facebook/Instagram পোল স্টিকার বসানোর নির্দিষ্ট বক্স। — <a href="https://www.canva.com/templates/?query=product+poll+quiz+instagram+story" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+            <div class="item-card"><strong>২০. রিলস কভার থাম্বনেইল:</strong> মাঝখানের ৪:৫ অংশে বড় বাংলা শিরোনাম, যাতে প্রোফাইল গ্রিডে লেখা কেটে না যায়। — <a href="https://www.canva.com/templates/?query=instagram+reels+cover+thumbnail+template" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-bold">Canva-তে ওপেন করুন ↗</a></div>
+        </div>
+
+        <!-- MODULE 6: 15 REELS SCRIPTS -->
+        <div id="module-6" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৬: ১৫টি রিলস ও শর্ট ভিডিও স্ক্রিপ্ট</h2>
+                <p class="text-slate-300 text-sm mt-1">অর্গানিক রিচ ও সেল বাড়াতে হুক + বডি + CTA ফরম্যাটে স্ক্রিপ্ট</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <div class="space-y-2.5">
+            <div class="item-card copyable-item"><strong>১. প্রোডাক্ট আনবক্সিং:</strong> <strong>হুক (০-৩ সে.):</strong> "অনলাইনে এই প্রোডাক্টটি অর্ডার করার আগে ভিডিওটি অবশ্যই দেখুন!" | <strong>বডি (৩-১৫ সে.):</strong> প্যাকেট খুলে ফিনিশিং ও কোয়ালিটি দেখান। | <strong>CTA:</strong> "ক্যাশ অন ডেলিভারিতে নিতে সেন্ড মেসেজ বাটনে ক্লিক করুন।"</div>
+            <div class="item-card copyable-item"><strong>২. সমস্যার সমাধান (Before vs After):</strong> <strong>হুক:</strong> "আপনারও কি প্রতিদিন [সমস্যা] হয়? ১০ সেকেন্ডে সমাধান দেখুন!" | <strong>বডি:</strong> সমস্যার দৃশ্য দেখিয়ে প্রোডাক্ট ব্যবহার করে সমাধান দেখান। | <strong>CTA:</strong> "অর্ডার করতে কমেন্টে 'চাই' লিখুন।"</div>
+            <div class="item-card copyable-item"><strong>৩. প্যাকিং ভিডিও:</strong> <strong>হুক:</strong> "দেখুন আপনাদের অর্ডার করা পার্সেলগুলো আমরা কীভাবে প্যাকিং করি!" | <strong>বডি:</strong> টাইম-ল্যাপসে প্রোডাক্ট চেক ও বাবল র‍্যাপ করার দৃশ্য। | <strong>CTA:</strong> "আজই অর্ডার করলে আগামীকাল ডেলিভারি পাবেন।"</div>
+            <div class="item-card copyable-item"><strong>৪. ৩টি কারণ কেন কিনবেন:</strong> <strong>হুক:</strong> "কেন আমাদের [প্রোডাক্ট] এখন ভাইরাল? ৩টি কারণ বলছি!" | <strong>বডি:</strong> আঙুল গুনে কোয়ালিটি, দাম ও রিটার্ন পলিসির কথা বলুন। | <strong>CTA:</strong> "স্টক শেষ হওয়ার আগেই বুকিং দিন।"</div>
+            <div class="item-card copyable-item"><strong>৫. সস্তা বনাম অরিজিনাল:</strong> <strong>হুক:</strong> "মার্কেটের ৩০০ টাকার প্রোডাক্ট আর আমাদের অরিজিনাল প্রোডাক্টের পার্থক্য দেখুন!" | <strong>বডি:</strong> দুই হাতে দুটি প্রোডাক্ট নিয়ে ওজন ও ফিনিশিং দেখান। | <strong>CTA:</strong> "অরিজিনাল প্রোডাক্ট নিতে ইনবক্স করুন।"</div>
+            <div class="item-card copyable-item"><strong>৬. কাস্টমার রিভিউ শোকেস:</strong> <strong>হুক:</strong> "গত সপ্তাহে ৫০০ জন কাস্টমার এটি নিয়ে কী বলেছেন জানেন?" | <strong>বডি:</strong> প্রোডাক্টের ভিডিওর ওপর কাস্টমারদের রিভিউ স্ক্রিনশট দেখান। | <strong>CTA:</strong> "দাম জানতে কমেন্ট করুন।"</div>
+            <div class="item-card copyable-item"><strong>৭. গিফট আইডিয়া:</strong> <strong>হুক:</strong> "প্রিয়জনকে কী গিফট দেবেন বুঝতে পারছেন না? সেরা সমাধান এখানে!" | <strong>বডি:</strong> সুন্দর গিফট বক্সে প্রোডাক্ট সাজিয়ে দেখান। | <strong>CTA:</strong> "ফ্রি গিফট র‍্যাপিংসহ অর্ডার করতে মেসেজ দিন।"</div>
+            <div class="item-card copyable-item"><strong>৮. লিমিটেড স্টক আর্জেন্সি:</strong> <strong>হুক:</strong> "মাত্র ৭ পিস বাকি! এরপর আর এই দামে পাবেন না।" | <strong>বডি:</strong> টেবিলে রাখা শেষ কয়েকটি পিস দেখান। | <strong>CTA:</strong> "হাতছাড়া করতে না চাইলে এখনি ঠিকানা ইনবক্স করুন।"</div>
+            <div class="item-card copyable-item"><strong>৯. ব্যবহারের গোপন টিপস:</strong> <strong>হুক:</strong> "[প্রোডাক্ট] ব্যবহার করার এই টিপসটি ৯০% মানুষ জানেন না!" | <strong>বডি:</strong> প্রোডাক্ট ব্যবহারের একটি সহজ হ্যাক দেখান। | <strong>CTA:</strong> "সংগ্রহ করতে পেজে মেসেজ দিন।"</div>
+            <div class="item-card copyable-item"><strong>১০. উদ্যোক্তার দিনলিপি:</strong> <strong>হুক:</strong> "একজন ছোট অনলাইন ব্যবসায়ীর সকালটা যেভাবে শুরু হয়!" | <strong>বডি:</strong> ইনবক্স চেক, স্টক গোছানো ও কুরিয়ারে পার্সেল দেওয়ার দৃশ্য। | <strong>CTA:</strong> "কালেকশন দেখতে পেজে নক দিন।"</div>
+            <div class="item-card copyable-item"><strong>১১. ASMR / নো-টকিং ভিডিও:</strong> <strong>হুক:</strong> কোনো কথা নয়, প্রোডাক্ট খোলার স্পষ্ট শব্দ ও মিউজিক। | <strong>বডি:</strong> ক্লোজ-আপে টেক্সচার দেখানো ও স্ক্রিনে দাম লেখা। | <strong>CTA:</strong> স্ক্রিনে টেক্সট: "অর্ডার করতে ইনবক্স করুন <span class="emoji">👇</span>"</div>
+            <div class="item-card copyable-item"><strong>১২. ফ্ল্যাশ সেল ঘোষণা:</strong> <strong>হুক:</strong> "আজকের জন্য দাম অর্ধেক করে দিলাম!" | <strong>বডি:</strong> রেগুলার দাম ও আজকের অফার দাম বলুন। | <strong>CTA:</strong> "রাত ১২টার আগেই অর্ডার কনফার্ম করুন।"</div>
+            <div class="item-card copyable-item"><strong>১৩. কোয়ালিটি টেস্ট (FAQ):</strong> <strong>হুক:</strong> "অনেকেই জিজ্ঞেস করেন এটি আসলেই টেকসই কি না—আজ পরীক্ষা করে দেখাব!" | <strong>বডি:</strong> প্রেশার বা ওয়াটার টেস্ট করে মজবুত দিকটি দেখান। | <strong>CTA:</strong> "অর্ডার করতে নিচে ক্লিক করুন।"</div>
+            <div class="item-card copyable-item"><strong>১৪. নতুন কালেকশন টিজার:</strong> <strong>হুক:</strong> "আগামীকাল আমাদের পেজে আসছে এক দারুণ চমক!" | <strong>বডি:</strong> নতুন প্রোডাক্টের আংশিক ঝলক দেখিয়ে কৌতূহল তৈরি করুন। | <strong>CTA:</strong> "আপডেট পেতে পেজটি ফলো দিয়ে রাখুন।"</div>
+            <div class="item-card copyable-item"><strong>১৫. মাইলফলক উদযাপন:</strong> <strong>হুক:</strong> "আলহামদুলিল্লাহ! আজ আমরা ১,০০০ ডেলিভারি সম্পন্ন করলাম!" | <strong>বডি:</strong> কৃতজ্ঞতা জানিয়ে ফ্রি ডেলিভারি অফার ঘোষণা করুন। | <strong>CTA:</strong> "অফারটি নিতে আজই ইনবক্স করুন।"</div>
+        </div>
+
+        <!-- MODULE 7: 10 INBOX REPLY SCRIPTS -->
+        <div id="module-7" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৭: ১০টি কনভার্শন-ফোকাসড ইনবক্স রিপ্লাই স্ক্রিপ্ট</h2>
+                <p class="text-slate-300 text-sm mt-1">"দাম কত?" থেকে অর্ডার কনফার্ম ও ফলো-আপ করার রেডি মেসেজ</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <div class="reply-box copyable-item">
+            <strong>১. কাস্টমার শুধু "দাম কত?" লিখলে:</strong><br>
+            আসসালামু আলাইকুম আপু/ভাইয়া <span class="emoji">😊</span> মেসেজ দেওয়ার জন্য ধন্যবাদ! <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর রেগুলার দাম ৳<span class="placeholder-tag">[আগের দাম]</span>, তবে আজকের অফারে পাচ্ছেন মাত্র ৳<span class="placeholder-tag">[অফার দাম]</span> টাকায়! <span class="emoji">✅</span> ছবির সাথে ১০০% মিল, <span class="emoji">✅</span> ক্যাশ অন ডেলিভারি। আপনি কি ঢাকার ভেতরে নেবেন নাকি বাইরে?
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>২. ডেলিভারি চার্জ ও সময় জানতে চাইলে:</strong><br>
+            জি আপু/ভাইয়া, সারা বাংলাদেশে হোম ডেলিভারি আছে <span class="emoji">🚚</span> ঢাকার ভেতরে ৳<span class="placeholder-tag">[চার্জ]</span> (২৪-৪৮ ঘণ্টা) এবং ঢাকার বাইরে ৳<span class="placeholder-tag">[চার্জ]</span> (২-৩ দিন)। প্রোডাক্ট হাতে পেয়ে চেক করে টাকা দেবেন। অর্ডারটি কি কনফার্ম করব?
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৩. "দাম বেশি / কমানো যাবে?" বললে:</strong><br>
+            আপনার কথা বুঝতে পারছি আপু/ভাইয়া। মার্কেটে কমেও পাবেন, কিন্তু সেগুলোর কোয়ালিটি ভালো হয় না। আমরা ১০০% অরিজিনাল দিচ্ছি। তবে আপনি যেহেতু আগ্রহ দেখিয়েছেন, আপনার জন্য ২টি নিলে ডেলিভারি চার্জ একদম ফ্রি করে দিচ্ছি! <span class="emoji">😊</span> কোনটা সুবিধা হবে বলুন?
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৪. "ছবির সাথে মিলবে তো?" (বিশ্বাস তৈরি):</strong><br>
+            একদম নিশ্চিন্ত থাকুন আপু/ভাইয়া! <span class="emoji">💯</span> আমাদের ওপেন বক্স ডেলিভারি সুবিধা আছে। ডেলিভারি ম্যানের সামনে প্রোডাক্ট খুলে চেক করবেন; মিল না পেলে সাথে সাথে রিটার্ন করে দেবেন! অর্ডার করতে নাম, ঠিকানা ও নম্বর দিন।
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৫. অর্ডার কনফার্ম করার ফরম্যাট:</strong><br>
+            ধন্যবাদ আপু/ভাইয়া! অর্ডারটি কনফার্ম করতে নিচের তথ্যগুলো দিন:<br>
+            ১. আপনার নাম: | ২. সম্পূর্ণ ঠিকানা (থানা ও জেলাসহ): | ৩. সচল মোবাইল নম্বর: | ৪. কালার/সাইজ:
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৬. তথ্য দেওয়ার পর অর্ডার কনফার্মেশন:</strong><br>
+            আলহামদুলিল্লাহ, আপনার অর্ডারটি কনফার্ম হয়েছে! <span class="emoji">🎉</span> প্রোডাক্ট: <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>, মোট বিল: ৳<span class="placeholder-tag">[মোট টাকা]</span> (ক্যাশ অন ডেলিভারি)। ডেলিভারি ম্যান যাওয়ার আগে কল করবে, ফোনটি সচল রাখবেন। ধন্যবাদ! <span class="emoji">❤️</span>
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৭. দাম শোনার পর রিপ্লাই না দিলে (২৪ ঘণ্টা পর ফলো-আপ):</strong><br>
+            আসসালামু আলাইকুম আপু/ভাইয়া <span class="emoji">😊</span> গতকাল আপনি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> সম্পর্কে জানতে চেয়েছিলেন। স্টক প্রায় শেষ, মাত্র কয়েক পিস বাকি। আজকের মধ্যে জানালে আপনার জন্য ১ পিস সরিয়ে রাখতে পারি। কী করব জানাবেন?
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৮. "পরে জানাব / ভেবে দেখি" বললে:</strong><br>
+            জি অবশ্যই আপু/ভাইয়া, সময় নিয়ে ভেবে দেখুন <span class="emoji">😊</span> শুধু জানিয়ে রাখি, আমাদের ৳<span class="placeholder-tag">[অফার দাম]</span> টাকার অফারটি <span class="placeholder-tag">[তারিখ]</span> পর্যন্ত চলবে। এর মধ্যে সিদ্ধান্ত নিলে মেসেজ দিলেই হবে। ভালো থাকবেন!
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>৯. স্টক আউট প্রোডাক্টের প্রি-বুকিং:</strong><br>
+            দুঃখিত আপু/ভাইয়া <span class="emoji">😔</span> <span class="placeholder-tag">[প্রোডাক্টের নাম]</span>-এর বর্তমান স্টক আজই শেষ হয়ে গেছে! আগামী <span class="placeholder-tag">[তারিখ]</span> নতুন স্টক আসছে। কোনো অগ্রিম ছাড়াই প্রি-বুকিং করে রাখতে পারেন, এলেই সবার আগে পাবেন। নামটি কি রাখব?
+        </div>
+        <div class="reply-box copyable-item">
+            <strong>১০. ডেলিভারির পর রিভিউ ও রিপিট অর্ডার:</strong><br>
+            আসসালামু আলাইকুম আপু/ভাইয়া! আশা করি <span class="placeholder-tag">[প্রোডাক্টের নাম]</span> হাতে পেয়েছেন <span class="emoji">😊</span> কেমন লেগেছে জানালে খুশি হব। আর আপনার পরবর্তী যেকোনো অর্ডারে পাচ্ছেন ১০% স্পেশাল ডিসকাউন্ট! <span class="emoji">🎁</span>
+        </div>
+
+        <!-- MODULE 8: 25 CHATGPT PROMPTS -->
+        <div id="module-8" class="module-header flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold">মডিউল ৮ (বোনাস): ২৫টি ChatGPT প্রম্পট (বাংলা ব্যবসার জন্য)</h2>
+                <p class="text-slate-300 text-sm mt-1">ChatGPT থেকে স্বাভাবিক কথ্য বাংলায় কনটেন্ট বের করার পরীক্ষিত কমান্ড</p>
+            </div>
+            <a href="#toc" class="no-print text-xs bg-amber-500 text-slate-900 font-bold px-3 py-1.5 rounded hover:bg-amber-400">↑ সূচীপত্র</a>
+        </div>
+
+        <div class="space-y-2.5">
+            <div class="item-card copyable-item"><strong>১. নতুন প্রোডাক্ট ক্যাপশন:</strong> "আমি বাংলাদেশের একজন অনলাইন ব্যবসায়ী। আমার প্রোডাক্ট [নাম], বৈশিষ্ট্য [বৈশিষ্ট্য] এবং দাম [দাম] টাকা। বাংলাদেশের ক্রেতাদের আকৃষ্ট করার মতো স্বাভাবিক কথ্য বাংলায় ৩টি ফেসবুক ক্যাপশন ও CTA লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২. স্টোরিটেলিং ক্যাপশন:</strong> "বাংলাদেশের ক্রেতাদের বাস্তব একটি সমস্যা দিয়ে শুরু করে আমার [প্রোডাক্ট] কীভাবে তার সমাধান দেয়, তা নিয়ে একটি আবেগপূর্ণ ছোট বাংলা ফেসবুক পোস্ট লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৩. আর্জেন্সি ক্যাপশন:</strong> "আমার [প্রোডাক্ট]-এর মাত্র [সংখ্যা] পিস বাকি আছে। ক্রেতাদের দ্রুত অর্ডার করার তাগিদ তৈরি করতে ৫টি ছোট বাংলা ক্যাপশন লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৪. রিভিউ প্রেজেন্টেশন:</strong> "একজন কাস্টমার আমার [প্রোডাক্ট] কিনে বলেছেন '[মন্তব্য]'। এটি ফেসবুকে শেয়ার করার জন্য একটি বিশ্বাসযোগ্য বাংলা ক্যাপশন লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৫. এনগেজমেন্ট প্রশ্ন:</strong> "আমার পেজের নিশ [নিশ]। কমেন্ট ও রিচ বাড়ানোর জন্য ক্রেতাদের জিজ্ঞেস করা যায় এমন ১০টি মজার বাংলা প্রশ্ন তৈরি করে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৬. ফিচার থেকে বেনিফিট:</strong> "আমার [প্রোডাক্ট]-এর বৈশিষ্ট্যগুলো হলো [বৈশিষ্ট্য]। এগুলো কাস্টমারের কী বাস্তব উপকার করবে তা সহজ বাংলায় বুলেট পয়েন্টে লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৭. গিফট অ্যাঙ্গেল:</strong> "আসন্ন [উৎসব/দিন] উপলক্ষে প্রিয়জনকে উপহার দেওয়ার জন্য আমার [প্রোডাক্ট] সেরা পছন্দ—এই থিমে একটি বাংলা ক্যাপশন লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>৮. যান্ত্রিক বাংলা ঠিক করা:</strong> "নিচের বাংলা লেখাটি অনুবাদের মতো শোনাচ্ছে। এটিকে বাংলাদেশের ফেসবুক ক্রেতাদের উপযোগী করে স্বাভাবিক কথ্য বাংলায় নতুন করে লিখে দাও: [ক্যাপশন]"</div>
+            <div class="item-card copyable-item"><strong>৯. PAS অ্যাড কপি:</strong> "Problem-Agitate-Solution ফর্মুলায় আমার [প্রোডাক্ট]-এর জন্য একটি ফেসবুক অ্যাড কপি বাংলায় লিখে দাও। কপিতে ক্যাশ অন ডেলিভারি হাইলাইট করবে।"</div>
+            <div class="item-card copyable-item"><strong>১০. অ্যাড হেডলাইন:</strong> "আমার [প্রোডাক্ট]-এর বিজ্ঞাপনের ছবির ওপর বসানোর জন্য ১০টি ছোট (৫-৭ শব্দের) আকর্ষণীয় বাংলা হেডলাইন লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১১. রিটার্গেটিং অ্যাড:</strong> "যারা ইনবক্সে দাম জিজ্ঞেস করেও [প্রোডাক্ট] কেনেননি, তাদেরকে [অফার] দিয়ে অর্ডার করানোর জন্য একটি রিটার্গেটিং অ্যাড কপি বাংলায় লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১২. অডিয়েন্স টার্গেটিং:</strong> "বাংলাদেশে [প্রোডাক্ট] (দাম [দাম] টাকা) বিক্রি করার জন্য Facebook Ads Manager-এ কী কী Detailed Targeting (Interests) ব্যবহার করা উচিত তা তালিকা করে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৩. ক্যারোসেল অ্যাড আইডিয়া:</strong> "আমার [প্রোডাক্ট] বিক্রির জন্য ৫ কার্ডের একটি ক্যারোসেল অ্যাডের প্রতি কার্ডে কী ছবি ও বাংলা লেখা থাকবে তা পরিকল্পনা করে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৪. কম্বো অফার আইডিয়া:</strong> "আমার পেজে [প্রোডাক্ট ১, ২, ৩] আছে। গড় অর্ডার মূল্য বাড়ানোর জন্য এগুলো দিয়ে ৫টি আকর্ষণীয় কম্বো অফার ও বাংলা নাম তৈরি করে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৫. খরচের তুলনা অ্যাড:</strong> "আমার [প্রোডাক্ট] কেনা যে দীর্ঘমেয়াদে সাশ্রয়ী, তা বোঝাতে একটি তুলনামূলক ফেসবুক অ্যাড কপি বাংলায় লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৬. ১৫ সেকেন্ডের রিলস স্ক্রিপ্ট:</strong> "আমার [প্রোডাক্ট]-এর জন্য ১৫ সেকেন্ডের একটি রিলস স্ক্রিপ্ট (হুক, বডি, CTA ও ভিজ্যুয়াল নির্দেশনাসহ) বাংলায় লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৭. ইনবক্স অবজেকশন হ্যান্ডলিং:</strong> "কাস্টমার ইনবক্সে বলছেন '[আপত্তি]'। অত্যন্ত ভদ্র ও পেশাদার বাংলায় এমন একটি উত্তর লিখে দাও যা তাকে অর্ডার করতে আশ্বস্ত করবে।"</div>
+            <div class="item-card copyable-item"><strong>১৮. আপসেল মেসেজ:</strong> "কাস্টমার [প্রোডাক্ট ১] অর্ডার করেছেন। তাকে বিরক্ত না করে সাথে [প্রোডাক্ট ২] নেওয়ার প্রস্তাব দেওয়ার জন্য একটি মিষ্টি বাংলা মেসেজ লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>১৯. অর্ডার কনফার্মেশন মেসেজ:</strong> "আমার অনলাইন শপ [পেজের নাম]-এর জন্য একটি প্রফেশনাল অর্ডার কনফার্মেশন ও ডেলিভারি পরবর্তী রিভিউ চাওয়ার মেসেজ লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২০. কাস্টমার পেইন পয়েন্ট:</strong> "বাংলাদেশের ক্রেতারা অনলাইনে [ক্যাটাগরি] কেনার সময় কী কী ভয় পান? এমন ৫টি ভয় এবং তার সমাধান পোস্টে কীভাবে লিখব তা জানাও।"</div>
+            <div class="item-card copyable-item"><strong>২১. ফ্ল্যাশ সেল ক্যাম্পেইন:</strong> "শুক্রবার ২৪ ঘণ্টার ফ্ল্যাশ সেলের জন্য টিজার পোস্ট, সেল শুরুর পোস্ট এবং শেষ ২ ঘণ্টার রিমাইন্ডার পোস্ট—এই ৩টি ক্যাপশন বাংলায় লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২২. মেসেঞ্জার অটো-রিপ্লাই:</strong> "আমার পেজ [নাম]-এর মেসেঞ্জারের জন্য একটি ওয়েলকাম মেসেজ এবং ৩টি কমন প্রশ্ন (দাম, ডেলিভারি, রিটার্ন)-এর সংক্ষিপ্ত বাংলা উত্তর লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২৩. পেজের বায়ো (Bio):</strong> "আমার পেজ [নাম], যেখানে [প্রোডাক্ট] বিক্রি হয়। পেজের Bio-তে দেওয়ার জন্য ১৫০ অক্ষরের মধ্যে একটি বিশ্বাসযোগ্য বাংলা বিবরণ লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২৪. রিটার্ন পলিসি:</strong> "বাংলাদেশের ই-কমার্স ব্যবসার উপযোগী একটি স্বচ্ছ ও ক্রেতা-বান্ধব রিটার্ন ও এক্সচেঞ্জ পলিসি বাংলায় লিখে দাও।"</div>
+            <div class="item-card copyable-item"><strong>২৫. সেলস ইমপ্রুভমেন্ট টিপস:</strong> "আমি ফেসবুকে [প্রোডাক্ট] বিক্রি করি। ইনবক্সে মেসেজ আসে কিন্তু সেল কম হয়। কনভার্শন বাড়ানোর জন্য ৫টি কার্যকরী কৌশল বাংলায় পরামর্শ দাও।"</div>
+        </div>
+
+        <!-- ENDING / THANK YOU & MOTIVATIONAL PAGE -->
+        <div id="ending-note" class="ending-page py-8 px-6 mt-10 border-2 border-amber-400 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white text-center shadow-xl">
+            <div class="inline-block bg-amber-500/20 border border-amber-400 text-amber-300 px-4 py-1 rounded-full text-sm font-bold mb-4">
+                <span class="emoji">🌟</span> আপনার উদ্যোক্তা যাত্রার শুভকামনা <span class="emoji">🌟</span>
+            </div>
+            
+            <h2 class="text-3xl md:text-4xl font-extrabold text-amber-400 mb-5 leading-snug">
+                "সফলতা একদিনে আসে না, কিন্তু প্রতিদিন সঠিক পদক্ষেপ নিলে একদিন ঠিকই আসে!"
+            </h2>
+
+            <div class="max-w-2xl mx-auto text-slate-200 text-base md:text-lg space-y-4 leading-relaxed mb-8">
+                <p>
+                    প্রিয় উদ্যোক্তা, একজন অনলাইন ব্যবসায়ী হিসেবে আপনার প্রতিদিনকার পরিশ্রম, ধৈর্য এবং স্বপ্নকে আমরা শ্রদ্ধা জানাই। প্রতিটি বড় ব্র্যান্ডই একদিন ছোট একটি ফেসবুক পেজ বা একটি মাত্র অর্ডার দিয়ে যাত্রা শুরু করেছিল।
+                </p>
+                <p>
+                    কনটেন্টের অভাবে আপনার ব্যবসার গতি যেন কখনো থেমে না যায়—সেই লক্ষ্যেই আমরা এই <strong>30 Days Facebook Sales Content Kit</strong> তৈরি করেছি। নিয়মিত পোস্ট করুন, কাস্টমারদের ভালোবাসা অর্জন করুন এবং আপনার ব্যবসাকে নিয়ে যান নতুন উচ্চতায়।
+                </p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 max-w-xl mx-auto mb-6">
+                <h3 class="text-xl font-bold text-emerald-400 mb-2">
+                    <span class="emoji">💛</span> আন্তরিক ধন্যবাদ ও কৃতজ্ঞতা
+                </h3>
+                <p class="text-sm md:text-base text-slate-200">
+                    আমাদের এই ডিজিটাল প্রোডাক্ট কিটটি সংগ্রহ করার জন্য আপনাকে অসংখ্য ধন্যবাদ। আপনার ব্যবসার উত্তরোত্তর সমৃদ্ধি ও সাফল্য কামনা করছি।
+                </p>
+            </div>
+
+            <div class="bg-amber-500 text-slate-950 rounded-xl p-4 max-w-md mx-auto shadow-lg">
+                <p class="text-xs font-bold uppercase tracking-wider mb-1">যেকোনো প্রয়োজনে বা সাপোর্টের জন্য যোগাযোগ করুন</p>
+                <p class="text-2xl font-extrabold flex items-center justify-center gap-2">
+                    <span class="emoji">📞</span> 01348-166644
+                </p>
+                <p class="text-xs font-semibold mt-0.5">(WhatsApp / সরাসরি কল)</p>
+            </div>
+
+            <div class="mt-6 no-print">
+                <a href="#toc" class="text-xs text-amber-300 underline hover:text-amber-200">↑ উপরে সূচীপত্রে ফিরে যান</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // GitHub Pages URL for shohidulrpl/fbkit (Auto-copies unbroken Unicode Bengali when clicked from PDF)
+        const GITHUB_COPY_BASE_URL = "https://shohidulrpl.github.io/fbkit/content_kit_book.html";
+
+        function showCopyModal(text, copiedAutomatically = true) {
+            const modal = document.getElementById('pdf-copy-modal');
+            const textarea = document.getElementById('copy-modal-textarea');
+            const status = document.getElementById('copy-modal-status');
+            if (!modal || !textarea) return;
+            textarea.value = text;
+            status.textContent = copiedAutomatically ? '✅ সম্পূর্ণ কপি হয়ে গেছে!' : '📋 নিচের বাটনে ক্লিক করে কপি করুন';
+            modal.classList.remove('hidden');
+        }
+
+        function closeCopyModal() {
+            const modal = document.getElementById('pdf-copy-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function copyFromModalTextarea() {
+            const textarea = document.getElementById('copy-modal-textarea');
+            if (!textarea) return;
+            textarea.select();
+            navigator.clipboard.writeText(textarea.value).then(() => {
+                document.getElementById('copy-modal-status').textContent = '✅ আবার কপি হয়েছে!';
+            });
+        }
+
+        // Attach Click-to-Copy Link (Works both on Web/HTML AND inside Printed/Saved PDF!)
+        window.addEventListener('DOMContentLoaded', () => {
+            const items = document.querySelectorAll('.copyable-item');
+            items.forEach(item => {
+                const rawText = item.innerText.replace(/^\d+\.\s*/, '').replace(/^অ্যাড\s*\d+:\s*/, '').trim();
+                const link = document.createElement('a');
+                link.className = 'pdf-copy-link';
+                link.textContent = '📋 কপি';
+                link.title = 'ক্লিক করে সম্পূর্ণ লেখাটি কপি করুন';
+
+                // Embed real Unicode text in URL hash so clicking inside PDF opens & copies unbroken Bengali text
+                const baseUrl = (window.location.protocol.startsWith('http')) ? window.location.href.split('#')[0] : GITHUB_COPY_BASE_URL;
+                link.href = `${baseUrl}#copy=${encodeURIComponent(rawText)}`;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+
+                // On Web/HTML view, copy immediately without leaving page
+                link.onclick = (e) => {
+                    e.preventDefault();
+                    navigator.clipboard.writeText(rawText).then(() => {
+                        link.textContent = '✅ কপি হয়েছে';
+                        setTimeout(() => { link.textContent = '📋 কপি'; }, 1800);
+                    }).catch(() => {
+                        showCopyModal(rawText, false);
+                    });
+                };
+
+                item.insertBefore(link, item.firstChild);
+            });
+
+            // Auto-copy if opened via PDF "📋 কপি" link (#copy=...)
+            if (window.location.hash && window.location.hash.startsWith('#copy=')) {
+                try {
+                    const decodedText = decodeURIComponent(window.location.hash.slice(6));
+                    if (decodedText) {
+                        navigator.clipboard.writeText(decodedText).then(() => {
+                            showCopyModal(decodedText, true);
+                        }).catch(() => {
+                            showCopyModal(decodedText, false);
+                        });
+                    }
+                } catch (err) {
+                    console.warn('Hash decode notice:', err);
+                }
+            }
+        });
+
+        // Export to Microsoft Word (.doc) with Noto Sans Bengali
+        function downloadWord() {
+            const cloneDoc = document.getElementById('documentContent').cloneNode(true);
+            cloneDoc.querySelectorAll('.no-print, .pdf-copy-link').forEach(el => el.remove());
+            const content = cloneDoc.innerHTML;
+            const header = `
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' 
+                      xmlns:w='urn:schemas-microsoft-com:office:word' 
+                      xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                    <meta charset='utf-8'>
+                    <title>30 Days Facebook Sales Content Kit</title>
+                    <style>
+                        body, p, div, span, td, th, li, h1, h2, h3 { font-family: 'Noto Sans Bengali', sans-serif; line-height: 1.65; color: #1e293b; }
+                        h1, h2, h3 { color: #0f172a; }
+                        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+                        th, td { border: 1px solid #94a3b8; padding: 8px; text-align: left; }
+                        th { background-color: #0f172a; color: #ffffff; }
+                        .item-card { border: 1px solid #cbd5e1; padding: 10px; margin-bottom: 10px; background-color: #f8fafc; }
+                        .reply-box { border: 1px solid #86efac; padding: 12px; margin-bottom: 12px; background-color: #f0fdf4; }
+                        .placeholder-tag { background-color: #fef3c7; color: #b45309; font-weight: bold; }
+                    </style>
+                </head>
+                <body>
+            `;
+            const footer = "</body></html>";
+            const sourceHTML = header + content + footer;
+            
+            const source = 'data:application/vnd.ms-word;charset=utf-8,' + encodeURIComponent(sourceHTML);
+            const fileDownload = document.createElement("a");
+            document.body.appendChild(fileDownload);
+            fileDownload.href = source;
+            fileDownload.download = '30-Days-Facebook-Sales-Content-Kit-Full.doc';
+            fileDownload.click();
+            document.body.removeChild(fileDownload);
+        }
+    </script>
+</body>
+</html>
+```
+
+### এটি কীভাবে কাজ করবে:
+১. আপনি এই `content_kit_book.html` ফাইলটি আপনার GitHub রিপোজিটরিতে আপলোড করে রাখবেন এবং এখান থেকে **PDF সেভ / প্রিন্ট** করে PDF ফাইলটি তৈরি করবেন।
+২. তৈরি করা **PDF ফাইলটির ভেতরেই** প্রতিটি ক্যাপশন, অ্যাড কপি, ইনবক্স রিপ্লাই এবং ChatGPT প্রম্পটের ডান পাশে **"📋 কপি"** বাটন থাকবে।
+৩. ক্রেতা PDF-এর ভেতর যেকোনো ক্যাপশনের পাশের **"📋 কপি"** বাটনে ক্লিক করলেই সেটি কোনো অক্ষর না ভেঙে সরাসরি কপি হয়ে যাবে এবং স্ক্রিনে কনফার্মেশন দেখাবে! (কোডের নিচে থাকা `GITHUB_COPY_BASE_URL` ভেরিয়েবলে আপনার GitHub পেজের লিংকটি বসিয়ে দেবেন)।
